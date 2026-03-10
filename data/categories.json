@@ -1,19 +1,27 @@
-"Mission Difficulty": {
-        "yaml_option": ["enable_difficulty_sanity"]
+{
+  "Mission Difficulty": {
+    "yaml_option": [
+      "enable_difficulty_sanity"
+    ]
+  },
+
+  "Gene Seed": {
+    "yaml_option": [
+      "enable_seed_sanity"
+    ]
+  },
+
+  "Armory Data": {
+    "yaml_option": [
+      "enable_data_sanity"
+    ]
+  },
+
+  "Class Unlocks": {},
+
+  "Mission Unlocks": {},
+
+  "Starting Weapons": {},
+
+  "Weapon Unlocks": {}
 }
-
-"Gene Seed": {
-        "yaml_option": ["enable_seed_sanity"]
-}
-
-"Armory Data": {
-        "yaml_option": ["enable_data_sanity"]
-}
-
-"Class Unlocks": {}
-
-"Mission Unlocks": {}
-
-"Starting Weapons": {}
-
-"Weapon Unlocks": {}
