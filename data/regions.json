@@ -1,6 +1,50 @@
 {
-  "Region": {
-    "connects_to": [],
-    "requires": ""
+  "$schema": "https://github.com/ManualForArchipelago/Manual/blob/main/schemas/Manual.regions.schema.json",
+  "Mission 1: Inferno": {
+    "starting": true,
+    "connects_to": ["Mission 2: Decapitation"]
+  },
+  "Mission 2: Decapitation": {
+    "requires": "|Progressive Mission:1|",
+    "connects_to": ["Mission 3: Vox Liberatis"]
+  },
+  "Mission 3: Vox Liberatis": {
+    "requires": "|Progressive Mission:2|",
+    "connects_to": ["Mission 4: Reliquary"]
+  },
+  "Mission 4: Reliquary": {
+    "requires": "|Progressive Mission:3|",
+    "connects_to": ["Mission 5: Fall of Atreus"]
+  },
+  "Mission 5: Fall of Atreus": {
+    "requires": "|Progressive Mission:4|",
+    "connects_to": ["Mission 6: Ballistic Engine"]
+  },
+  "Mission 6: Ballistic Engine": {
+    "requires": "|Progressive Mission:5|",
+    "connects_to": ["Mission 7: Termination"]
+  },
+   "Mission 7: Termination": {
+    "requires": "|Progressive Mission:6|",
+    "connects_to": ["Mission 8: Obelisk"]
+  },
+   "Mission 8: Obelisk": {
+    "requires": "|Progressive Mission:7|",
+    "connects_to": ["Mission 9: Exfiltration"]
+  },
+  "Mission 9: Exfiltration": {
+    "requires": "|Progressive Mission:8|",
+    "connects_to": ["Mission 10: Vortex"]
+  },
+  "Mission 10: Vortex": {
+    "requires": "|Progressive Mission:9|",
+    "connects_to": ["Mission 11: Reclamation"]
+  },
+   "Mission 11: Reclamation": {
+    "requires": "|Progressive Mission:10|",
+    "connects_to": ["Mission 12: Disruption"]
+  },
+   "Mission 12: Disruption": {
+    "requires": "|Progressive Mission:11|"
   }
 }
