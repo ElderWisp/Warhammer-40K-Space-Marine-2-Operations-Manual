@@ -3,7 +3,7 @@
 }
 
 "Gene Seed": {
-    "yaml_option": ["enable_seed_sanity"]
+        "yaml_option": ["enable_seed_sanity"]
 }
 
 "Armory Data": {
