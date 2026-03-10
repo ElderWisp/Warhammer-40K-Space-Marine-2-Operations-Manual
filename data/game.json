@@ -1,7 +1,18 @@
 {
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
-  "game": "Template",
+  "game": "Warhammer 40,000: Space Marine 2 Operations",
   "creator": "ElderWisp",
   "filler_item_name": "Filler",
-  "starting_items": []
+  "starting_items": [
+    {
+      "item_categories": ["Class Unlocks"],
+      "random": 1
+    },
+    {
+      "item_categories": ["Starting Weapons"]
+    },
+    {
+      "items": ["Mission 1: Inferno"]
+    }
+  ]
 }
