@@ -1,8 +1,260 @@
 [
   {
     "count": 1,
-    "name": "Item",
-    "category": [],
-    "filler": true
+    "name": "Tactical Class Unlock",
+    "category": ["Class Unlocks"],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Assault Class Unlock",
+    "category": ["Class Unlocks"],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Vanguard Class Unlock",
+    "category": ["Class Unlocks"],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Bulwark Class Unlock",
+    "category": ["Class Unlocks"],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Sniper Class Unlock",
+    "category": ["Class Unlocks"],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Heavy Class Unlock",
+    "category": ["Class Unlocks"],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Techmarine Class Unlock",
+    "category": ["Class Unlocks"],
+    "progression": true
+  },
+  {
+    "count": 7,
+    "name": "Progressive Primary [Tactical]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 2,
+    "name": "Progressive Secondary [Tactical]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Progressive Melee [Tactical]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 4,
+    "name": "Progressive Secondary [Assault]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 4,
+    "name": "Progressive Melee [Assault]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 3,
+    "name": "Progressive Primary [Vanguard]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 3,
+    "name": "Progressive Secondary [Vanguard]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 2,
+    "name": "Progressive Melee [Vanguard]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 3,
+    "name": "Progressive Secondary [Bulwark]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 4,
+    "name": "Progressive Melee [Bulwark]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 4,
+    "name": "Progressive Primary [Sniper]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 2,
+    "name": "Progressive Secondary [Sniper]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 4,
+    "name": "Progressive Primary [Heavy]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 3,
+    "name": "Progressive Secondary [Heavy]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 4,
+    "name": "Progressive Primary [Techmarine]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 4,
+    "name": "Progressive Secondary [Techmarine]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 3,
+    "name": "Progressive Melee [Techmarine]",
+    "category": ["Weapon Unlocks"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Auto Bolt Rifle [Tactical]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bolt Pistol [Tactical]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Combat Knife [Tactical]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bolt Pistol [Assault]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Chainsword [Assault]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Instigator Bolt Carbine [Vanguard]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bolt Pistol [Vanguard]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Combat Knife [Vanguard]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bolt Pistol [Bulwark]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Chainsword [Bulwark]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Stalker Bolt Rifle [Sniper]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bolt Pistol [Sniper]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Combat Knife [Sniper]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Heavy Bolt Rifle [Heavy]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bolt Pistol [Heavy]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Auto Bolt Rifle [Techmarine]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bolt Pistol [Techmarine]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Combat Knife [Techmarine]",
+    "category": ["Starting Weapons"],
+    "useful": true
+  },
+  {
+    "count": 11,
+    "name": "Progressive Mission",
+    "category": ["Mission Unlocks"],
+    "progression": true
   }
 ]
