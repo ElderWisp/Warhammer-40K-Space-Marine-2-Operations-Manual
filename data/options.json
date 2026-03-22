@@ -22,7 +22,7 @@
         }
     },
     "user": {
-        "difficulty_sanity":{
+        "enable_difficulty_sanity":{
             "description": [
                 "Adds checks for every difficulty cleared on each mission.",
                 "If a mission is cleared on a high difficulty, the lower difficulties will be counted as checked",
@@ -33,7 +33,7 @@
             "default": false,
             "group": "Additional Checks"
         },
-        "gene_seed_sanity":{
+        "enable_gene_seed_sanity":{
             "description": [
                 "Adds checks for collecting the Gene Seed in each mission as each class."
             ],
@@ -42,7 +42,7 @@
             "default": false,
             "group": "Additional Checks"
         },
-        "armory_data_sanity": {
+        "enable_armory_data_sanity": {
             "description": [
                 "Adds checks for collecting the Armory Data in each mission as each class."
             ],
