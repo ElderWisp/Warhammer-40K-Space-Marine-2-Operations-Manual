@@ -304,5 +304,317 @@
     "region": "Mission 1: Inferno",
     "category": ["Mission Class Weapon Conpletion"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:4|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Instigator Bolt Carbine]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Combat Knife]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Bolt Carbine]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Occulus Bolt Carbine]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Melta Rifle]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Heavy Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Inferno Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Neo-Volkite Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Chainsword]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Vanguard] [Power Axe]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Chainsword]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Heavy Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Plasma Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Neo-Volkite Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Thunder Hammer]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Power Fist]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Power Sword]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Bulwark] [Power Axe]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:4|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Stalker Bolt Rifle]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Combat Knife]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Instigator Bolt Carbine]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Bolt Sniper Rifle]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Bolt Carbine]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Las Fusil]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:4|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Heavy Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Sniper] [Inferno Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Heavy Bolt Rilfe]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Heavy Bolter]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Heavy Plasma Incinetator]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Multi-Melta]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Pyrecannon]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:4|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Heavy Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Plasma Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Heavy] [Inferno Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Auto Bolt Rifle]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Combat Knife]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Bolt Rifle]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Heavy Bolt Rifle]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Occulus Bolt Carbine]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Plasma Incinerator]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:4|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Heavy Bolt Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Plasma Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Inferno Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:3|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Neo-Volkite Pistol]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:4|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Power Sword]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Power Axe]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 1: Inferno [Techmarine] [Omnissian Axe]",
+    "region": "Mission 1: Inferno",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   }
 ]
