@@ -4,19 +4,6 @@
       "enable_difficulty_sanity"
     ]
   },
-
-  "Gene Seed": {
-    "yaml_option": [
-      "enable_gene_seed_sanity"
-    ]
-  },
-
-  "Armory Data": {
-    "yaml_option": [
-      "enable_armory_data_sanity"
-    ]
-  },
-
   "Class Unlocks": {},
 
   "Mission Unlocks": {},
@@ -29,5 +16,77 @@
 
   "Mission Class Completion": {},
 
-  "Mission Class Weapon Conpletion": {}
+  "Mission Class Weapon Conpletion": {},
+
+  "Tactical Gene Seed": {
+    "yaml_option": [
+      "enable_gene_seed_sanity"
+    ]
+  },
+  "Assault Gene Seed": {
+    "yaml_option": [
+      "enable_gene_seed_sanity"
+    ]
+  },
+  "Vanguard Gene Seed": {
+    "yaml_option": [
+      "enable_gene_seed_sanity"
+    ]
+  },
+  "Bulwark Gene Seed": {
+    "yaml_option": [
+      "enable_gene_seed_sanity"
+    ]
+  },
+  "Sniper Gene Seed": {
+    "yaml_option": [
+      "enable_gene_seed_sanity"
+    ]
+  },
+  "Heavy Gene Seed": {
+    "yaml_option": [
+      "enable_gene_seed_sanity"
+    ]
+  },
+  "Techmarine Gene Seed": {
+    "yaml_option": [
+      "enable_gene_seed_sanity"
+    ]
+  },
+  "Tactical Armory Data": {
+    "yaml_option": [
+      "enable_armory_data_sanity"
+    ]
+  },
+  "Assault Armory Data": {
+    "yaml_option": [
+      "enable_armory_data_sanity"
+    ]
+  },
+  "Vanguard Armory Data": {
+    "yaml_option": [
+      "enable_armory_data_sanity"
+    ]
+  },
+  "Bulwark Armory Data": {
+    "yaml_option": [
+      "enable_armory_data_sanity"
+    ]
+  },
+  "Sniper Armory Data": {
+    "yaml_option": [
+      "enable_armory_data_sanity"
+    ]
+  },
+  "Heavy Armory Data": {
+    "yaml_option": [
+      "enable_armory_data_sanity"
+    ]
+  },
+  "Techmarine Armory Data": {
+    "yaml_option": [
+      "enable_armory_data_sanity"
+    ]
+  },
+  "Class Victories": {}
 }
