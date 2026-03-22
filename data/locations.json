@@ -6808,49 +6808,49 @@
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
     "requires": "|Tactical Class Unlock|",
-    "place_item": "Tactical Victory"
+    "place_item": ["Tactical Victory"]
   },
   {
     "name": "Mission 12: Disruption [Assault]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
     "requires": "|Assault Class Unlock|",
-    "place_item": "Assault Victory"
+    "place_item": ["Assault Victory"]
   },
   {
     "name": "Mission 12: Disruption [Vanguard]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
     "requires": "|Vanguard Class Unlock|",
-    "place_item": "Vanguard Victory"
+    "place_item": ["Vanguard Victory"]
   },
   {
     "name": "Mission 12: Disruption [Bulwark]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
     "requires": "|Bulwark Class Unlock|",
-    "place_item": "Bulwark Victory"
+    "place_item": ["Bulwark Victory"]
   },
   {
     "name": "Mission 12: Disruption [Sniper]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
     "requires": "|Sniper Class Unlock|",
-    "place_item": "Sniper Victory"
+    "place_item": ["Sniper Victory"]
   },
   {
     "name": "Mission 12: Disruption [Heavy]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
     "requires": "|Heavy Class Unlock|",
-    "place_item": "Heavy Victory"
+    "place_item": ["Heavy Victory"]
   },
   {
     "name": "Mission 12: Disruption [Techmarine]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
     "requires": "|Techmarine Class Unlock|",
-    "place_item": "Techmarine Victory"
+    "place_item": ["Techmarine Victory"]
   },
   {
     "name": "Mission 12: Disruption [Minimal]",
