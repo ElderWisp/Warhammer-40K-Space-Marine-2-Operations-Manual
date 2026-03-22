@@ -1544,313 +1544,313 @@
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Instigator Bolt Carbine]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Combat Knife]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Bolt Carbine]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Occulus Bolt Carbine]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Melta Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Heavy Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Inferno Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Neo-Volkite Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Chainsword]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Power Axe]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Chainsword]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Heavy Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Plasma Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Neo-Volkite Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Thunder Hammer]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Power Fist]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Power Sword]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Power Axe]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:4|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Stalker Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Combat Knife]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Instigator Bolt Carbine]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Bolt Sniper Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Bolt Carbine]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Las Fusil]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:4|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Heavy Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Inferno Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Heavy Bolt Rilfe]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Heavy Bolter]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Heavy Plasma Incinetator]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Multi-Melta]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Pyrecannon]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:4|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Heavy Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Plasma Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Inferno Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Auto Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Combat Knife]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Heavy Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Occulus Bolt Carbine]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Plasma Incinerator]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:4|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Heavy Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Plasma Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Inferno Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Neo-Volkite Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:4|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Power Sword]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Power Axe]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Omnissian Axe]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
@@ -2030,13 +2030,13 @@
   {
     "name": "Mission 4: Reliquary [Tactical] [Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Combat Knife]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -2084,19 +2084,19 @@
   {
     "name": "Mission 4: Reliquary [Tactical] [Heavy Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Plasma Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Chainsword]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Melee [Tactical]:1|"
   },
   {
@@ -2108,367 +2108,367 @@
   {
     "name": "Mission 4: Reliquary [Assault] [Chainsword]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Heavy Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Plasma Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Inferno Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Neo-Volkite Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:4|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Thunder Hammer]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Power Fist]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Power Sword]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Power Axe]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:4|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Instigator Bolt Carbine]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Combat Knife]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Bolt Carbine]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Occulus Bolt Carbine]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Melta Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Heavy Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Inferno Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Neo-Volkite Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Chainsword]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Power Axe]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Chainsword]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Heavy Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Plasma Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Neo-Volkite Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Thunder Hammer]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Power Fist]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Power Sword]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Power Axe]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:4|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Stalker Bolt Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Combat Knife]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Instigator Bolt Carbine]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Bolt Sniper Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Bolt Carbine]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Las Fusil]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:4|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Heavy Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Inferno Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Heavy Bolt Rilfe]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Heavy Bolter]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Heavy Plasma Incinetator]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Multi-Melta]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Pyrecannon]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:4|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Heavy Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Plasma Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Inferno Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Auto Bolt Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Combat Knife]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Bolt Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Heavy Bolt Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Occulus Bolt Carbine]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Plasma Incinerator]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:4|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Heavy Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Plasma Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Inferno Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Neo-Volkite Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:4|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Power Sword]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Power Axe]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Omnissian Axe]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
