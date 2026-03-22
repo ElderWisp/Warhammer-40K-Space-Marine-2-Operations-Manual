@@ -256,5 +256,40 @@
     "name": "Progressive Mission",
     "category": ["Mission Unlocks"],
     "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Tactical Victory",
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Assault Victory",
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Vanguard Victory",
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Bulwark Victory",
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Sniper Victory",
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Heavy Victory",
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Techmarine Victory",
+    "progression": true
   }
 ]
