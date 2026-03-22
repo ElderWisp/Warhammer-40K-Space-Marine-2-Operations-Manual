@@ -616,5 +616,623 @@
     "region": "Mission 1: Inferno",
     "category": ["Mission Class Weapon Conpletion"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation Clear",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Completion"],
+    "requires": "|Tactical CLass Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Completion"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Completion"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Completion"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Completion"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Completion"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Completion"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Minimal]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation [Average]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation [Substantial]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation [Ruthless]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation [Lethal]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation [Absolute]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Gene Seed]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Gene Seed"],
+    "requires": "|Tactical CLass Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Gene Seed]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Gene Seed"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Gene Seed]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Gene Seed"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Gene Seed]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Gene Seed"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Gene Seed]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Gene Seed"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Gene Seed]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Gene Seed"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Gene Seed]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Gene Seed"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Armory Data]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Armory Data"],
+    "requires": "|Tactical CLass Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Armory Data]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Armory Data"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Armory Data]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Armory Data"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Armory Data]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Armory Data"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Armory Data]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Armory Data"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Armory Data]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Armory Data"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Armory Data]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Armory Data"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Auto Bolt Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Combat Knife]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Bolt Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Heavy Bolt Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Stalker Bolt Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Bolt Carbine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Plasma Incinerator]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Melta Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Pyreblaster]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Heavy Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Plasma Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Tactical] [Chainsword]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Tactical Class Unlock| and |Progressive Melee [Tactical]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Chainsword]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Heavy Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Plasma Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Inferno Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Neo-Volkite Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:4|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Thunder Hammer]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Power Fist]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Power Sword]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Assault] [Power Axe]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:4|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Instigator Bolt Carbine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Combat Knife]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Bolt Carbine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Occulus Bolt Carbine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Melta Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Heavy Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Inferno Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Neo-Volkite Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Chainsword]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Vanguard] [Power Axe]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Chainsword]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Heavy Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Plasma Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Neo-Volkite Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Thunder Hammer]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Power Fist]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Power Sword]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Bulwark] [Power Axe]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:4|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Stalker Bolt Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Combat Knife]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Instigator Bolt Carbine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Bolt Sniper Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Bolt Carbine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Las Fusil]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:4|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Heavy Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Sniper] [Inferno Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Heavy Bolt Rilfe]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Heavy Bolter]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Heavy Plasma Incinetator]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Multi-Melta]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Pyrecannon]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:4|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Heavy Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Plasma Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Heavy] [Inferno Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Auto Bolt Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Combat Knife]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Bolt Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Heavy Bolt Rifle]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Occulus Bolt Carbine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Plasma Incinerator]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:4|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Heavy Bolt Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Plasma Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Inferno Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:3|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Neo-Volkite Pistol]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:4|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Power Sword]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Power Axe]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 2: Decapitation [Techmarine] [Omnissian Axe]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Class Weapon Conpletion"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   }
 ]
