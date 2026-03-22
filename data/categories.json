@@ -7,13 +7,13 @@
 
   "Gene Seed": {
     "yaml_option": [
-      "enable_seed_sanity"
+      "enable_gene_seed_sanity"
     ]
   },
 
   "Armory Data": {
     "yaml_option": [
-      "enable_data_sanity"
+      "enable_armory_data_sanity"
     ]
   },
 
