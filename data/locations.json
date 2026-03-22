@@ -6807,43 +6807,50 @@
     "name": "Mission 12: Disruption [Tactical]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical Class Unlock|"
+    "requires": "|Tactical Class Unlock|",
+    "place_item": "Tactical Victory"
   },
   {
     "name": "Mission 12: Disruption [Assault]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
-    "requires": "|Assault Class Unlock|"
+    "requires": "|Assault Class Unlock|",
+    "place_item": "Assault Victory"
   },
   {
     "name": "Mission 12: Disruption [Vanguard]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
-    "requires": "|Vanguard Class Unlock|"
+    "requires": "|Vanguard Class Unlock|",
+    "place_item": "Vanguard Victory"
   },
   {
     "name": "Mission 12: Disruption [Bulwark]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
-    "requires": "|Bulwark Class Unlock|"
+    "requires": "|Bulwark Class Unlock|",
+    "place_item": "Bulwark Victory"
   },
   {
     "name": "Mission 12: Disruption [Sniper]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
-    "requires": "|Sniper Class Unlock|"
+    "requires": "|Sniper Class Unlock|",
+    "place_item": "Sniper Victory"
   },
   {
     "name": "Mission 12: Disruption [Heavy]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
-    "requires": "|Heavy Class Unlock|"
+    "requires": "|Heavy Class Unlock|",
+    "place_item": "Heavy Victory"
   },
   {
     "name": "Mission 12: Disruption [Techmarine]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
-    "requires": "|Techmarine Class Unlock|"
+    "requires": "|Techmarine Class Unlock|",
+    "place_item": "Techmarine Victory"
   },
   {
     "name": "Mission 12: Disruption [Minimal]",
@@ -7414,5 +7421,10 @@
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Weapon Conpletion"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
+  },
+  {
+    "name": "Goal",
+    "requires": "|Tactical Victory| and |Assault Victory| and |Vanguard Victory| and |Bulwark Victory| and |Sniper Victory| and |Heavy Victory| and |Techmarine Victory|",
+    "victory": true
   }
 ]
