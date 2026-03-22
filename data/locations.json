@@ -86,85 +86,85 @@
   {
     "name": "Mission 1: Inferno [Tactical] [Gene Seed]",
     "region": "Mission 1: Inferno",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Gene Seed]",
     "region": "Mission 1: Inferno",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Gene Seed]",
     "region": "Mission 1: Inferno",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Gene Seed]",
     "region": "Mission 1: Inferno",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Gene Seed]",
     "region": "Mission 1: Inferno",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Gene Seed]",
     "region": "Mission 1: Inferno",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Gene Seed]",
     "region": "Mission 1: Inferno",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Armory Data]",
     "region": "Mission 1: Inferno",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Armory Data]",
     "region": "Mission 1: Inferno",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Armory Data]",
     "region": "Mission 1: Inferno",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Armory Data]",
     "region": "Mission 1: Inferno",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Armory Data]",
     "region": "Mission 1: Inferno",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Armory Data]",
     "region": "Mission 1: Inferno",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Armory Data]",
     "region": "Mission 1: Inferno",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -704,85 +704,85 @@
   {
     "name": "Mission 2: Decapitation [Tactical] [Gene Seed]",
     "region": "Mission 2: Decapitation",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Gene Seed]",
     "region": "Mission 2: Decapitation",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Gene Seed]",
     "region": "Mission 2: Decapitation",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Gene Seed]",
     "region": "Mission 2: Decapitation",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Gene Seed]",
     "region": "Mission 2: Decapitation",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Gene Seed]",
     "region": "Mission 2: Decapitation",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Gene Seed]",
     "region": "Mission 2: Decapitation",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Armory Data]",
     "region": "Mission 2: Decapitation",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Armory Data]",
     "region": "Mission 2: Decapitation",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Armory Data]",
     "region": "Mission 2: Decapitation",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Armory Data]",
     "region": "Mission 2: Decapitation",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Armory Data]",
     "region": "Mission 2: Decapitation",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Armory Data]",
     "region": "Mission 2: Decapitation",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Armory Data]",
     "region": "Mission 2: Decapitation",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -1322,85 +1322,85 @@
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Gene Seed]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Gene Seed]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Gene Seed]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Gene Seed]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Gene Seed]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Gene Seed]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Gene Seed]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Armory Data]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Armory Data]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard] [Armory Data]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark] [Armory Data]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper] [Armory Data]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy] [Armory Data]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine] [Armory Data]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -1940,85 +1940,85 @@
   {
     "name": "Mission 4: Reliquary [Tactical] [Gene Seed]",
     "region": "Mission 4: Reliquary",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Gene Seed]",
     "region": "Mission 4: Reliquary",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Gene Seed]",
     "region": "Mission 4: Reliquary",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Gene Seed]",
     "region": "Mission 4: Reliquary",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Gene Seed]",
     "region": "Mission 4: Reliquary",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Gene Seed]",
     "region": "Mission 4: Reliquary",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Gene Seed]",
     "region": "Mission 4: Reliquary",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Armory Data]",
     "region": "Mission 4: Reliquary",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Armory Data]",
     "region": "Mission 4: Reliquary",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard] [Armory Data]",
     "region": "Mission 4: Reliquary",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark] [Armory Data]",
     "region": "Mission 4: Reliquary",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper] [Armory Data]",
     "region": "Mission 4: Reliquary",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy] [Armory Data]",
     "region": "Mission 4: Reliquary",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine] [Armory Data]",
     "region": "Mission 4: Reliquary",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -2558,85 +2558,85 @@
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Gene Seed]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Assault] [Gene Seed]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Vanguard] [Gene Seed]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Bulwark] [Gene Seed]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Sniper] [Gene Seed]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Heavy] [Gene Seed]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Techmarine] [Gene Seed]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Armory Data]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Assault] [Armory Data]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Vanguard] [Armory Data]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Bulwark] [Armory Data]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Sniper] [Armory Data]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Heavy] [Armory Data]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Techmarine] [Armory Data]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -3176,85 +3176,85 @@
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Gene Seed]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Assault] [Gene Seed]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Vanguard] [Gene Seed]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Bulwark] [Gene Seed]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Sniper] [Gene Seed]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Heavy] [Gene Seed]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Techmarine] [Gene Seed]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Armory Data]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Assault] [Armory Data]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Vanguard] [Armory Data]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Bulwark] [Armory Data]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Sniper] [Armory Data]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Heavy] [Armory Data]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Techmarine] [Armory Data]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -3794,85 +3794,85 @@
   {
     "name": "Mission 7: Termination [Tactical] [Gene Seed]",
     "region": "Mission 7: Termination",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Assault] [Gene Seed]",
     "region": "Mission 7: Termination",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Vanguard] [Gene Seed]",
     "region": "Mission 7: Termination",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Bulwark] [Gene Seed]",
     "region": "Mission 7: Termination",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Sniper] [Gene Seed]",
     "region": "Mission 7: Termination",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Heavy] [Gene Seed]",
     "region": "Mission 7: Termination",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Techmarine] [Gene Seed]",
     "region": "Mission 7: Termination",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Tactical] [Armory Data]",
     "region": "Mission 7: Termination",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Assault] [Armory Data]",
     "region": "Mission 7: Termination",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Vanguard] [Armory Data]",
     "region": "Mission 7: Termination",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Bulwark] [Armory Data]",
     "region": "Mission 7: Termination",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Sniper] [Armory Data]",
     "region": "Mission 7: Termination",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Heavy] [Armory Data]",
     "region": "Mission 7: Termination",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Techmarine] [Armory Data]",
     "region": "Mission 7: Termination",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -4412,85 +4412,85 @@
   {
     "name": "Mission 8: Obelisk [Tactical] [Gene Seed]",
     "region": "Mission 8: Obelisk",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Assault] [Gene Seed]",
     "region": "Mission 8: Obelisk",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Vanguard] [Gene Seed]",
     "region": "Mission 8: Obelisk",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Bulwark] [Gene Seed]",
     "region": "Mission 8: Obelisk",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Sniper] [Gene Seed]",
     "region": "Mission 8: Obelisk",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Heavy] [Gene Seed]",
     "region": "Mission 8: Obelisk",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Techmarine] [Gene Seed]",
     "region": "Mission 8: Obelisk",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Tactical] [Armory Data]",
     "region": "Mission 8: Obelisk",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Assault] [Armory Data]",
     "region": "Mission 8: Obelisk",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Vanguard] [Armory Data]",
     "region": "Mission 8: Obelisk",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Bulwark] [Armory Data]",
     "region": "Mission 8: Obelisk",
-    "category": ["Armory Data"],
+    "category": ["Bulwark rmory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Sniper] [Armory Data]",
     "region": "Mission 8: Obelisk",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Heavy] [Armory Data]",
     "region": "Mission 8: Obelisk",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Techmarine] [Armory Data]",
     "region": "Mission 8: Obelisk",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -5030,85 +5030,85 @@
   {
     "name": "Mission 9: Exfiltration [Tactical] [Gene Seed]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Assault] [Gene Seed]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Vanguard] [Gene Seed]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Bulwark] [Gene Seed]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Sniper] [Gene Seed]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Heavy] [Gene Seed]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Techmarine] [Gene Seed]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Tactical] [Armory Data]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Assault] [Armory Data]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Vanguard] [Armory Data]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Bulwark] [Armory Data]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Sniper] [Armory Data]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Heavy] [Armory Data]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Techmarine] [Armory Data]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -5648,85 +5648,85 @@
   {
     "name": "Mission 10: Vortex [Tactical] [Gene Seed]",
     "region": "Mission 10: Vortex",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Assault] [Gene Seed]",
     "region": "Mission 10: Vortex",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Vanguard] [Gene Seed]",
     "region": "Mission 10: Vortex",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Bulwark] [Gene Seed]",
     "region": "Mission 10: Vortex",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Sniper] [Gene Seed]",
     "region": "Mission 10: Vortex",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Heavy] [Gene Seed]",
     "region": "Mission 10: Vortex",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Techmarine] [Gene Seed]",
     "region": "Mission 10: Vortex",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Tactical] [Armory Data]",
     "region": "Mission 10: Vortex",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Assault] [Armory Data]",
     "region": "Mission 10: Vortex",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Vanguard] [Armory Data]",
     "region": "Mission 10: Vortex",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Bulwark] [Armory Data]",
     "region": "Mission 10: Vortex",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Sniper] [Armory Data]",
     "region": "Mission 10: Vortex",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Heavy] [Armory Data]",
     "region": "Mission 10: Vortex",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Techmarine] [Armory Data]",
     "region": "Mission 10: Vortex",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -6266,85 +6266,85 @@
   {
     "name": "Mission 11: Reclamation [Tactical] [Gene Seed]",
     "region": "Mission 11: Reclamation",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Assault] [Gene Seed]",
     "region": "Mission 11: Reclamation",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Vanguard] [Gene Seed]",
     "region": "Mission 11: Reclamation",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Bulwark] [Gene Seed]",
     "region": "Mission 11: Reclamation",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Sniper] [Gene Seed]",
     "region": "Mission 11: Reclamation",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Heavy] [Gene Seed]",
     "region": "Mission 11: Reclamation",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Techmarine] [Gene Seed]",
     "region": "Mission 11: Reclamation",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Tactical] [Armory Data]",
     "region": "Mission 11: Reclamation",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Assault] [Armory Data]",
     "region": "Mission 11: Reclamation",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Vanguard] [Armory Data]",
     "region": "Mission 11: Reclamation",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Bulwark] [Armory Data]",
     "region": "Mission 11: Reclamation",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Sniper] [Armory Data]",
     "region": "Mission 11: Reclamation",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Heavy] [Armory Data]",
     "region": "Mission 11: Reclamation",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Techmarine] [Armory Data]",
     "region": "Mission 11: Reclamation",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -6891,85 +6891,85 @@
   {
     "name": "Mission 12: Disruption [Tactical] [Gene Seed]",
     "region": "Mission 12: Disruption",
-    "category": ["Gene Seed"],
+    "category": ["Tactical Gene Seed"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Assault] [Gene Seed]",
     "region": "Mission 12: Disruption",
-    "category": ["Gene Seed"],
+    "category": ["Assault Gene Seed"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Vanguard] [Gene Seed]",
     "region": "Mission 12: Disruption",
-    "category": ["Gene Seed"],
+    "category": ["Vanguard Gene Seed"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Bulwark] [Gene Seed]",
     "region": "Mission 12: Disruption",
-    "category": ["Gene Seed"],
+    "category": ["Bulwark Gene Seed"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Sniper] [Gene Seed]",
     "region": "Mission 12: Disruption",
-    "category": ["Gene Seed"],
+    "category": ["Sniper Gene Seed"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Heavy] [Gene Seed]",
     "region": "Mission 12: Disruption",
-    "category": ["Gene Seed"],
+    "category": ["Heavy Gene Seed"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Techmarine] [Gene Seed]",
     "region": "Mission 12: Disruption",
-    "category": ["Gene Seed"],
+    "category": ["Techmarine Gene Seed"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Tactical] [Armory Data]",
     "region": "Mission 12: Disruption",
-    "category": ["Armory Data"],
+    "category": ["Tactical Armory Data"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Assault] [Armory Data]",
     "region": "Mission 12: Disruption",
-    "category": ["Armory Data"],
+    "category": ["Assault Armory Data"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Vanguard] [Armory Data]",
     "region": "Mission 12: Disruption",
-    "category": ["Armory Data"],
+    "category": ["Vanguard Armory Data"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Bulwark] [Armory Data]",
     "region": "Mission 12: Disruption",
-    "category": ["Armory Data"],
+    "category": ["Bulwark Armory Data"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Sniper] [Armory Data]",
     "region": "Mission 12: Disruption",
-    "category": ["Armory Data"],
+    "category": ["Sniper Armory Data"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Heavy] [Armory Data]",
     "region": "Mission 12: Disruption",
-    "category": ["Armory Data"],
+    "category": ["Heavy Armory Data"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Techmarine] [Armory Data]",
     "region": "Mission 12: Disruption",
-    "category": ["Armory Data"],
+    "category": ["Techmarine Armory Data"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
