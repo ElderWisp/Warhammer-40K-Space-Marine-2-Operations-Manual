@@ -8,43 +8,43 @@
   {
     "name": "Mission 1: Inferno [Tactical]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Assault]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Sniper]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Heavy]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -626,43 +626,43 @@
   {
     "name": "Mission 2: Decapitation [Tactical]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Assault]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -1244,43 +1244,43 @@
   {
     "name": "Mission 3: Vox Liberatis [Tactical]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Vanguard]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Bulwark]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Sniper]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Heavy]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Techmarine]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -1862,43 +1862,43 @@
   {
     "name": "Mission 4: Reliquary [Tactical]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Assault]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Vanguard]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Bulwark]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Sniper]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Heavy]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Techmarine]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -2480,43 +2480,43 @@
   {
     "name": "Mission 5: Fall of Atreus [Tactical]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Assault]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Vanguard]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Bulwark]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Sniper]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Heavy]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Techmarine]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -3098,43 +3098,43 @@
   {
     "name": "Mission 6: Ballistic Engine [Tactical]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Assault]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Vanguard]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Bulwark]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Sniper]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Heavy]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Techmarine]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -3716,43 +3716,43 @@
   {
     "name": "Mission 7: Termination [Tactical]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Assault]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Vanguard]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Bulwark]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Sniper]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Heavy]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Techmarine]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -4334,43 +4334,43 @@
   {
     "name": "Mission 8: Obelisk [Tactical]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Assault]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Vanguard]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Bulwark]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Sniper]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Heavy]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Techmarine]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -4952,43 +4952,43 @@
   {
     "name": "Mission 9: Exfiltration [Tactical]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Assault]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Vanguard]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Bulwark]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Sniper]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Heavy]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Techmarine]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -5570,43 +5570,43 @@
   {
     "name": "Mission 10: Vortex [Tactical]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Assault]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Vanguard]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Bulwark]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Sniper]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Heavy]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Techmarine]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -6188,43 +6188,43 @@
   {
     "name": "Mission 11: Reclamation [Tactical]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Assault]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Vanguard]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Bulwark]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Sniper]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Heavy]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Techmarine]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
@@ -6806,49 +6806,49 @@
   {
     "name": "Mission 12: Disruption [Tactical]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Completion"],
+    "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|",
     "place_item": ["Tactical Victory"]
   },
   {
     "name": "Mission 12: Disruption [Assault]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Completion"],
+    "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|",
     "place_item": ["Assault Victory"]
   },
   {
     "name": "Mission 12: Disruption [Vanguard]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Completion"],
+    "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|",
     "place_item": ["Vanguard Victory"]
   },
   {
     "name": "Mission 12: Disruption [Bulwark]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Completion"],
+    "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|",
     "place_item": ["Bulwark Victory"]
   },
   {
     "name": "Mission 12: Disruption [Sniper]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Completion"],
+    "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|",
     "place_item": ["Sniper Victory"]
   },
   {
     "name": "Mission 12: Disruption [Heavy]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Completion"],
+    "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|",
     "place_item": ["Heavy Victory"]
   },
   {
     "name": "Mission 12: Disruption [Techmarine]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Completion"],
+    "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|",
     "place_item": ["Techmarine Victory"]
   },

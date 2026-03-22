@@ -88,5 +88,12 @@
       "enable_armory_data_sanity"
     ]
   },
-  "Class Victories": {}
+  "Class Victories": {},
+  "Tactical Missions": {},
+  "Assault Missions": {},
+  "Vanguard Missions": {},
+  "Bulwark Missions": {},
+  "Sniper Missions": {},
+  "Heavy Missions": {},
+  "Techmarine Missions": {}
 }
