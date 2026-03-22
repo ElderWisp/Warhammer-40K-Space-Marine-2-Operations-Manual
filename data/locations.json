@@ -170,451 +170,451 @@
   {
     "name": "Mission 1: Inferno [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Combat Knife]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Bolt Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Bolt Carbine]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Plasma Incinerator]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Melta Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Pyreblaster]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Heavy Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:1|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Plasma Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:2|"
   },
   {
     "name": "Mission 1: Inferno [Tactical] [Chainsword]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Melee [Tactical]:1|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Chainsword]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Heavy Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:1|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Plasma Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:2|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Inferno Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:3|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Neo-Volkite Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:4|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Thunder Hammer]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:1|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Power Fist]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:2|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Power Sword]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:3|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Power Axe]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:4|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Instigator Bolt Carbine]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Combat Knife]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Bolt Carbine]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:1|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Occulus Bolt Carbine]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:2|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Melta Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:3|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Heavy Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:1|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Inferno Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:2|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Neo-Volkite Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:3|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Chainsword]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:1|"
   },
   {
     "name": "Mission 1: Inferno [Vanguard] [Power Axe]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:2|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Chainsword]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Heavy Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:1|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Plasma Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:2|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Neo-Volkite Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:3|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Thunder Hammer]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:1|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Power Fist]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:2|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Power Sword]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:3|"
   },
   {
     "name": "Mission 1: Inferno [Bulwark] [Power Axe]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:4|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Stalker Bolt Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Combat Knife]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Instigator Bolt Carbine]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:1|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Bolt Sniper Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:2|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Bolt Carbine]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:3|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Las Fusil]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:4|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Heavy Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:1|"
   },
   {
     "name": "Mission 1: Inferno [Sniper] [Inferno Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:2|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Heavy Bolt Rilfe]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Heavy Bolter]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:1|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Heavy Plasma Incinetator]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:2|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Multi-Melta]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:3|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Pyrecannon]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:4|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Heavy Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:1|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Plasma Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:2|"
   },
   {
     "name": "Mission 1: Inferno [Heavy] [Inferno Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:3|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Auto Bolt Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Combat Knife]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Bolt Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:1|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Heavy Bolt Rifle]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:2|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Occulus Bolt Carbine]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:3|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Plasma Incinerator]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:4|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Heavy Bolt Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:1|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Plasma Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:2|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Inferno Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:3|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Neo-Volkite Pistol]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:4|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Power Sword]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:1|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Power Axe]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:2|"
   },
   {
     "name": "Mission 1: Inferno [Techmarine] [Omnissian Axe]",
     "region": "Mission 1: Inferno",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 1 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
@@ -788,451 +788,451 @@
   {
     "name": "Mission 2: Decapitation [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Combat Knife]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Bolt Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Bolt Carbine]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Plasma Incinerator]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Melta Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Pyreblaster]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Heavy Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Plasma Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Chainsword]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Melee [Tactical]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Chainsword]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Heavy Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Plasma Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Inferno Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Neo-Volkite Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:4|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Thunder Hammer]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Power Fist]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Power Sword]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Power Axe]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:4|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Instigator Bolt Carbine]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Combat Knife]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Bolt Carbine]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Occulus Bolt Carbine]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Melta Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Heavy Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Inferno Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Neo-Volkite Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Chainsword]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Vanguard] [Power Axe]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Vanguard]"],
     "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Chainsword]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Heavy Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Plasma Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Neo-Volkite Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Thunder Hammer]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Power Fist]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Power Sword]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Bulwark] [Power Axe]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Bulwark]"],
     "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:4|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Stalker Bolt Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Combat Knife]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Sniper]"],
     "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Instigator Bolt Carbine]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Bolt Sniper Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Bolt Carbine]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Las Fusil]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:4|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Heavy Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Sniper] [Inferno Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Sniper]"],
     "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Heavy Bolt Rilfe]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Heavy Bolter]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Heavy Plasma Incinetator]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Multi-Melta]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Pyrecannon]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:4|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Heavy Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Plasma Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Heavy] [Inferno Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Heavy]"],
     "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Auto Bolt Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Combat Knife]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Bolt Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Heavy Bolt Rifle]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Occulus Bolt Carbine]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Plasma Incinerator]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Primaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:4|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Heavy Bolt Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Plasma Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Inferno Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:3|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Neo-Volkite Pistol]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Secondaries [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:4|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Power Sword]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:1|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Power Axe]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:2|"
   },
   {
     "name": "Mission 2: Decapitation [Techmarine] [Omnissian Axe]",
     "region": "Mission 2: Decapitation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 2 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
@@ -1406,139 +1406,139 @@
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Combat Knife]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Bolt Carbine]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Plasma Incinerator]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Melta Rifle]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Pyreblaster]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Heavy Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Plasma Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Tactical] [Chainsword]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Melee [Tactical]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Chainsword]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Heavy Bolt Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Plasma Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Inferno Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Neo-Volkite Pistol]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:4|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Thunder Hammer]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:1|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Power Fist]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:2|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Power Sword]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:3|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Power Axe]",
     "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 3 Melees [Assault]"],
     "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:4|"
   },
   {
@@ -2024,7 +2024,7 @@
   {
     "name": "Mission 4: Reliquary [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -2042,43 +2042,43 @@
   {
     "name": "Mission 4: Reliquary [Tactical] [Bolt Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Bolt Carbine]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Plasma Incinerator]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Melta Rifle]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Pyreblaster]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -2102,7 +2102,7 @@
   {
     "name": "Mission 4: Reliquary [Assault] [Bolt Pistol]",
     "region": "Mission 4: Reliquary",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 4 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
@@ -2642,7 +2642,7 @@
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -2660,43 +2660,43 @@
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Bolt Rifle]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Bolt Carbine]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Plasma Incinerator]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Melta Rifle]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Tactical] [Pyreblaster]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -2720,7 +2720,7 @@
   {
     "name": "Mission 5: Fall of Atreus [Assault] [Bolt Pistol]",
     "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 5 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
@@ -3260,7 +3260,7 @@
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -3278,43 +3278,43 @@
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Bolt Rifle]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Bolt Carbine]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Plasma Incinerator]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Melta Rifle]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Pyreblaster]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -3338,7 +3338,7 @@
   {
     "name": "Mission 6: Ballistic Engine [Assault] [Bolt Pistol]",
     "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 6 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
@@ -3878,7 +3878,7 @@
   {
     "name": "Mission 7: Termination [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -3896,43 +3896,43 @@
   {
     "name": "Mission 7: Termination [Tactical] [Bolt Rifle]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 7: Termination [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 7: Termination [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 7: Termination [Tactical] [Bolt Carbine]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 7: Termination [Tactical] [Plasma Incinerator]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 7: Termination [Tactical] [Melta Rifle]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 7: Termination [Tactical] [Pyreblaster]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -3956,7 +3956,7 @@
   {
     "name": "Mission 7: Termination [Assault] [Bolt Pistol]",
     "region": "Mission 7: Termination",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 7 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
@@ -4496,7 +4496,7 @@
   {
     "name": "Mission 8: Obelisk [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -4514,43 +4514,43 @@
   {
     "name": "Mission 8: Obelisk [Tactical] [Bolt Rifle]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 8: Obelisk [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 8: Obelisk [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 8: Obelisk [Tactical] [Bolt Carbine]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 8: Obelisk [Tactical] [Plasma Incinerator]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 8: Obelisk [Tactical] [Melta Rifle]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 8: Obelisk [Tactical] [Pyreblaster]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -4574,7 +4574,7 @@
   {
     "name": "Mission 8: Obelisk [Assault] [Bolt Pistol]",
     "region": "Mission 8: Obelisk",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 8 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
@@ -5114,7 +5114,7 @@
   {
     "name": "Mission 9: Exfiltration [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -5132,43 +5132,43 @@
   {
     "name": "Mission 9: Exfiltration [Tactical] [Bolt Rifle]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 9: Exfiltration [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 9: Exfiltration [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 9: Exfiltration [Tactical] [Bolt Carbine]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 9: Exfiltration [Tactical] [Plasma Incinerator]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 9: Exfiltration [Tactical] [Melta Rifle]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 9: Exfiltration [Tactical] [Pyreblaster]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -5192,7 +5192,7 @@
   {
     "name": "Mission 9: Exfiltration [Assault] [Bolt Pistol]",
     "region": "Mission 9: Exfiltration",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 9 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
@@ -5732,7 +5732,7 @@
   {
     "name": "Mission 10: Vortex [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -5750,43 +5750,43 @@
   {
     "name": "Mission 10: Vortex [Tactical] [Bolt Rifle]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 10: Vortex [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 10: Vortex [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 10: Vortex [Tactical] [Bolt Carbine]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 10: Vortex [Tactical] [Plasma Incinerator]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 10: Vortex [Tactical] [Melta Rifle]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 10: Vortex [Tactical] [Pyreblaster]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -5810,7 +5810,7 @@
   {
     "name": "Mission 10: Vortex [Assault] [Bolt Pistol]",
     "region": "Mission 10: Vortex",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 10 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
@@ -6350,7 +6350,7 @@
   {
     "name": "Mission 11: Reclamation [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -6368,43 +6368,43 @@
   {
     "name": "Mission 11: Reclamation [Tactical] [Bolt Rifle]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 11: Reclamation [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 11: Reclamation [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 11: Reclamation [Tactical] [Bolt Carbine]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 11: Reclamation [Tactical] [Plasma Incinerator]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 11: Reclamation [Tactical] [Melta Rifle]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 11: Reclamation [Tactical] [Pyreblaster]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -6428,7 +6428,7 @@
   {
     "name": "Mission 11: Reclamation [Assault] [Bolt Pistol]",
     "region": "Mission 11: Reclamation",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 11 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
@@ -6975,7 +6975,7 @@
   {
     "name": "Mission 12: Disruption [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock|"
   },
   {
@@ -6993,43 +6993,43 @@
   {
     "name": "Mission 12: Disruption [Tactical] [Bolt Rifle]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
   },
   {
     "name": "Mission 12: Disruption [Tactical] [Heavy Bolt Rifle]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
   },
   {
     "name": "Mission 12: Disruption [Tactical] [Stalker Bolt Rifle]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
   },
   {
     "name": "Mission 12: Disruption [Tactical] [Bolt Carbine]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
   },
   {
     "name": "Mission 12: Disruption [Tactical] [Plasma Incinerator]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
   },
   {
     "name": "Mission 12: Disruption [Tactical] [Melta Rifle]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
   },
   {
     "name": "Mission 12: Disruption [Tactical] [Pyreblaster]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Primaries [Tactical]"],
     "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
   },
   {
@@ -7053,7 +7053,7 @@
   {
     "name": "Mission 12: Disruption [Assault] [Bolt Pistol]",
     "region": "Mission 12: Disruption",
-    "category": ["Mission Class Weapon Conpletion"],
+    "category": ["Mission 12 Secondaries [Assault]"],
     "requires": "|Assault Class Unlock|"
   },
   {
