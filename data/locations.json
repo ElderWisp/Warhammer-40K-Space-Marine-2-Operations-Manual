@@ -9,7 +9,7 @@
     "name": "Mission 1: Inferno [Tactical]",
     "region": "Mission 1: Inferno",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Assault]",
@@ -87,7 +87,7 @@
     "name": "Mission 1: Inferno [Tactical] [Gene Seed]",
     "region": "Mission 1: Inferno",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Gene Seed]",
@@ -129,7 +129,7 @@
     "name": "Mission 1: Inferno [Tactical] [Armory Data]",
     "region": "Mission 1: Inferno",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 1: Inferno [Assault] [Armory Data]",
@@ -627,7 +627,7 @@
     "name": "Mission 2: Decapitation [Tactical]",
     "region": "Mission 2: Decapitation",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Assault]",
@@ -705,7 +705,7 @@
     "name": "Mission 2: Decapitation [Tactical] [Gene Seed]",
     "region": "Mission 2: Decapitation",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Gene Seed]",
@@ -747,7 +747,7 @@
     "name": "Mission 2: Decapitation [Tactical] [Armory Data]",
     "region": "Mission 2: Decapitation",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Assault] [Armory Data]",
@@ -1245,7 +1245,7 @@
     "name": "Mission 3: Vox Liberatis [Tactical]",
     "region": "Mission 3: Vox Liberatis",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault]",
@@ -1323,7 +1323,7 @@
     "name": "Mission 3: Vox Liberatis [Tactical] [Gene Seed]",
     "region": "Mission 3: Vox Liberatis",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Gene Seed]",
@@ -1365,7 +1365,7 @@
     "name": "Mission 3: Vox Liberatis [Tactical] [Armory Data]",
     "region": "Mission 3: Vox Liberatis",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 3: Vox Liberatis [Assault] [Armory Data]",
@@ -1863,7 +1863,7 @@
     "name": "Mission 4: Reliquary [Tactical]",
     "region": "Mission 4: Reliquary",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Assault]",
@@ -1941,7 +1941,7 @@
     "name": "Mission 4: Reliquary [Tactical] [Gene Seed]",
     "region": "Mission 4: Reliquary",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Gene Seed]",
@@ -1983,7 +1983,7 @@
     "name": "Mission 4: Reliquary [Tactical] [Armory Data]",
     "region": "Mission 4: Reliquary",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Assault] [Armory Data]",
@@ -2481,7 +2481,7 @@
     "name": "Mission 5: Fall of Atreus [Tactical]",
     "region": "Mission 5: Fall of Atreus",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Assault]",
@@ -2559,7 +2559,7 @@
     "name": "Mission 5: Fall of Atreus [Tactical] [Gene Seed]",
     "region": "Mission 5: Fall of Atreus",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Assault] [Gene Seed]",
@@ -2601,7 +2601,7 @@
     "name": "Mission 5: Fall of Atreus [Tactical] [Armory Data]",
     "region": "Mission 5: Fall of Atreus",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 5: Fall of Atreus [Assault] [Armory Data]",
@@ -3099,7 +3099,7 @@
     "name": "Mission 6: Ballistic Engine [Tactical]",
     "region": "Mission 6: Ballistic Engine",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Assault]",
@@ -3177,7 +3177,7 @@
     "name": "Mission 6: Ballistic Engine [Tactical] [Gene Seed]",
     "region": "Mission 6: Ballistic Engine",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Assault] [Gene Seed]",
@@ -3219,7 +3219,7 @@
     "name": "Mission 6: Ballistic Engine [Tactical] [Armory Data]",
     "region": "Mission 6: Ballistic Engine",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Assault] [Armory Data]",
@@ -3717,7 +3717,7 @@
     "name": "Mission 7: Termination [Tactical]",
     "region": "Mission 7: Termination",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Assault]",
@@ -3795,7 +3795,7 @@
     "name": "Mission 7: Termination [Tactical] [Gene Seed]",
     "region": "Mission 7: Termination",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Assault] [Gene Seed]",
@@ -3837,7 +3837,7 @@
     "name": "Mission 7: Termination [Tactical] [Armory Data]",
     "region": "Mission 7: Termination",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 7: Termination [Assault] [Armory Data]",
@@ -4335,7 +4335,7 @@
     "name": "Mission 8: Obelisk [Tactical]",
     "region": "Mission 8: Obelisk",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Assault]",
@@ -4413,7 +4413,7 @@
     "name": "Mission 8: Obelisk [Tactical] [Gene Seed]",
     "region": "Mission 8: Obelisk",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Assault] [Gene Seed]",
@@ -4455,7 +4455,7 @@
     "name": "Mission 8: Obelisk [Tactical] [Armory Data]",
     "region": "Mission 8: Obelisk",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Assault] [Armory Data]",
@@ -4953,7 +4953,7 @@
     "name": "Mission 9: Exfiltration [Tactical]",
     "region": "Mission 9: Exfiltration",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Assault]",
@@ -5031,7 +5031,7 @@
     "name": "Mission 9: Exfiltration [Tactical] [Gene Seed]",
     "region": "Mission 9: Exfiltration",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Assault] [Gene Seed]",
@@ -5073,7 +5073,7 @@
     "name": "Mission 9: Exfiltration [Tactical] [Armory Data]",
     "region": "Mission 9: Exfiltration",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 9: Exfiltration [Assault] [Armory Data]",
@@ -5571,7 +5571,7 @@
     "name": "Mission 10: Vortex [Tactical]",
     "region": "Mission 10: Vortex",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Assault]",
@@ -5649,7 +5649,7 @@
     "name": "Mission 10: Vortex [Tactical] [Gene Seed]",
     "region": "Mission 10: Vortex",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Assault] [Gene Seed]",
@@ -5691,7 +5691,7 @@
     "name": "Mission 10: Vortex [Tactical] [Armory Data]",
     "region": "Mission 10: Vortex",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Assault] [Armory Data]",
@@ -6189,7 +6189,7 @@
     "name": "Mission 11: Reclamation [Tactical]",
     "region": "Mission 11: Reclamation",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Assault]",
@@ -6267,7 +6267,7 @@
     "name": "Mission 11: Reclamation [Tactical] [Gene Seed]",
     "region": "Mission 11: Reclamation",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Assault] [Gene Seed]",
@@ -6309,7 +6309,7 @@
     "name": "Mission 11: Reclamation [Tactical] [Armory Data]",
     "region": "Mission 11: Reclamation",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 11: Reclamation [Assault] [Armory Data]",
@@ -6807,7 +6807,7 @@
     "name": "Mission 12: Disruption [Tactical]",
     "region": "Mission 12: Disruption",
     "category": ["Mission Class Completion"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Assault]",
@@ -6885,7 +6885,7 @@
     "name": "Mission 12: Disruption [Tactical] [Gene Seed]",
     "region": "Mission 12: Disruption",
     "category": ["Gene Seed"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Assault] [Gene Seed]",
@@ -6927,7 +6927,7 @@
     "name": "Mission 12: Disruption [Tactical] [Armory Data]",
     "region": "Mission 12: Disruption",
     "category": ["Armory Data"],
-    "requires": "|Tactical CLass Unlock|"
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Assault] [Armory Data]",
