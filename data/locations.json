@@ -7425,6 +7425,7 @@
   {
     "name": "Goal",
     "requires": "|Tactical Victory| and |Assault Victory| and |Vanguard Victory| and |Bulwark Victory| and |Sniper Victory| and |Heavy Victory| and |Techmarine Victory|",
-    "victory": true
+    "victory": true,
+    "category": ["Class Victories"]
   }
 ]
