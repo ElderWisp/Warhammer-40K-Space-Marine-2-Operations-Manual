@@ -61,7 +61,7 @@
 			"default": false,
 			"group": "Additional Checks"
 		},
-        "class_clear_amount": {
+        "goal": {
             "description": [
                 "How many classes to clear the latest mission with to unlock goal."
 
