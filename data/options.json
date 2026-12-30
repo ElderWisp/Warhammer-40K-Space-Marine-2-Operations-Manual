@@ -35,7 +35,7 @@
         },
         "enable_gene_seed_sanity":{
             "description": [
-                "Adds checks for collecting the Gene Seed in each mission as each class."
+                "Adds checks for collecting the Gene Seed in each mission."
             ],
             "diaplay_name": "Gene Seed Sanity",
             "type": "Toggle",
@@ -44,13 +44,23 @@
         },
         "enable_armory_data_sanity": {
             "description": [
-                "Adds checks for collecting the Armory Data in each mission as each class."
+                "Adds checks for collecting the Armory Data in each mission."
             ],
             "diaplay_name": "Armory Data Sanity",
             "type": "Toggle",
             "default": false,
             "group": "Additional Checks"
         },
+		"enable_weapon_sanity":{
+			"description": [
+				"Adds checks for completing missions with every mission as every class."
+				"This adds a significant amount of checks, make sure to check with your host if this is okay."
+			],
+			"display_name": "Weapon Sanity",
+			"type": "Toggle",
+			"default": false,
+			"group": "Additional Checks"
+		},
         "goal": {
             "description": [
                 "The goal for the archipelago."

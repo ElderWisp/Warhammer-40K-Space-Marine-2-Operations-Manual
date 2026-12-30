@@ -1,4 +1,5 @@
 [
+ "_comment": "Mission Clears [All Class]"
   {
     "name": "Mission 1: Inferno Clear",
     "region": "Mission 1: Inferno",
@@ -6,11 +7,152 @@
     "requires": ""
   },
   {
+    "name": "Mission 2: Decapitation Clear",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 3: Vox Liberatis Clear",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 4: Reliquary Clear",
+    "region": "Mission 4: Reliquary",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 5: Fall of Atreus Clear",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 6: Ballistic Engine Clear",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 7: Termination Clear",
+    "region": "Mission 7: Termination",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 8: Obelisk Clear",
+    "region": "Mission 8: Obelisk",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 9: Exfiltration Clear",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 10: Vortex Clear",
+    "region": "Mission 10: Vortex",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 11: Reclamation Clear",
+    "region": "Mission 11: Reclamation",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 12: Disruption Clear",
+    "region": "Mission 12: Disruption",
+    "category": ["Mission Completion"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission Clears [Tactical]"
+  {
     "name": "Mission 1: Inferno [Tactical]",
     "region": "Mission 1: Inferno",
     "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|"
   },
+  {
+    "name": "Mission 2: Decapitation [Tactical]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 3: Vox Liberatis [Tactical]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 4: Reliquary [Tactical]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Tactical]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Tactical]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 7: Termination [Tactical]",
+    "region": "Mission 7: Termination",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 8: Obelisk [Tactical]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 9: Exfiltration [Tactical]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 10: Vortex [Tactical]",
+    "region": "Mission 10: Vortex",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 11: Reclamation [Tactical]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 12: Disruption [Tactical]",
+    "region": "Mission 12: Disruption",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|",
+    "place_item": ["Tactical Victory"]
+  }
+]
+
+[
+ "_comment": "Mission Clears [Assault]"
   {
     "name": "Mission 1: Inferno [Assault]",
     "region": "Mission 1: Inferno",
@@ -18,11 +160,153 @@
     "requires": "|Assault Class Unlock|"
   },
   {
+    "name": "Mission 2: Decapitation [Assault]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 3: Vox Liberatis [Assault]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 4: Reliquary [Assault]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Assault]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Assault]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 7: Termination [Assault]",
+    "region": "Mission 7: Termination",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 8: Obelisk [Assault]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 9: Exfiltration [Assault]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 10: Vortex [Assault]",
+    "region": "Mission 10: Vortex",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 11: Reclamation [Assault]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 12: Disruption [Assault]",
+    "region": "Mission 12: Disruption",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|",
+    "place_item": ["Assault Victory"]
+  }
+]
+
+[
+ "_comment": "Mission Clears [Vanguard]"
+  {
     "name": "Mission 1: Inferno [Vanguard]",
     "region": "Mission 1: Inferno",
     "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|"
   },
+  {
+    "name": "Mission 2: Decapitation [Vanguard]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 3: Vox Liberatis [Vanguard]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 4: Reliquary [Vanguard]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Vanguard]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Vanguard]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 7: Termination [Vanguard]",
+    "region": "Mission 7: Termination",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 8: Obelisk [Vanguard]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 9: Exfiltration [Vanguard]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 10: Vortex [Vanguard]",
+    "region": "Mission 10: Vortex",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 11: Reclamation [Vanguard]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 12: Disruption [Vanguard]",
+    "region": "Mission 12: Disruption",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|",
+    "place_item": ["Vanguard Victory"]
+  }
+]
+
+[
+ "_comment": "Mission Clears [Bulwark]"
   {
     "name": "Mission 1: Inferno [Bulwark]",
     "region": "Mission 1: Inferno",
@@ -30,11 +314,153 @@
     "requires": "|Bulwark Class Unlock|"
   },
   {
+    "name": "Mission 2: Decapitation [Bulwark]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 3: Vox Liberatis [Bulwark]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 4: Reliquary [Bulwark]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Bulwark]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Bulwark]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 7: Termination [Bulwark]",
+    "region": "Mission 7: Termination",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 8: Obelisk [Bulwark]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 9: Exfiltration [Bulwark]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 10: Vortex [Bulwark]",
+    "region": "Mission 10: Vortex",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 11: Reclamation [Bulwark]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 12: Disruption [Bulwark]",
+    "region": "Mission 12: Disruption",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|",
+    "place_item": ["Bulwark Victory"]
+  }
+]
+
+[
+ "_comment": "Mission Clears [Sniper]"
+  {
     "name": "Mission 1: Inferno [Sniper]",
     "region": "Mission 1: Inferno",
     "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|"
   },
+  {
+    "name": "Mission 2: Decapitation [Sniper]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 3: Vox Liberatis [Sniper]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 4: Reliquary [Sniper]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Sniper]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Sniper]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 7: Termination [Sniper]",
+    "region": "Mission 7: Termination",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 8: Obelisk [Sniper]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 9: Exfiltration [Sniper]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 10: Vortex [Sniper]",
+    "region": "Mission 10: Vortex",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 11: Reclamation [Sniper]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 12: Disruption [Sniper]",
+    "region": "Mission 12: Disruption",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|",
+    "place_item": ["Sniper Victory"]
+  }
+]
+
+[
+ "_comment": "Mission Clears [Heavy]"
   {
     "name": "Mission 1: Inferno [Heavy]",
     "region": "Mission 1: Inferno",
@@ -42,11 +468,153 @@
     "requires": "|Heavy Class Unlock|"
   },
   {
+    "name": "Mission 2: Decapitation [Heavy]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 3: Vox Liberatis [Heavy]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 4: Reliquary [Heavy]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Heavy]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Heavy]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 7: Termination [Heavy]",
+    "region": "Mission 7: Termination",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 8: Obelisk [Heavy]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 9: Exfiltration [Heavy]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 10: Vortex [Heavy]",
+    "region": "Mission 10: Vortex",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 11: Reclamation [Heavy]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 12: Disruption [Heavy]",
+    "region": "Mission 12: Disruption",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|",
+    "place_item": ["Heavy Victory"]
+  }
+]
+
+[
+ "_comment": "Mission Clears [Techmarine]"
+  {
     "name": "Mission 1: Inferno [Techmarine]",
     "region": "Mission 1: Inferno",
     "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|"
   },
+  {
+    "name": "Mission 2: Decapitation [Techmarine]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 3: Vox Liberatis [Techmarine]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 4: Reliquary [Techmarine]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Techmarine]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Techmarine]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 7: Termination [Techmarine]",
+    "region": "Mission 7: Termination",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 8: Obelisk [Techmarine]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 9: Exfiltration [Techmarine]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 10: Vortex [Techmarine]",
+    "region": "Mission 10: Vortex",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 11: Reclamation [Techmarine]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 12: Disruption [Techmarine]",
+    "region": "Mission 12: Disruption",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|",
+    "place_item": ["Techmarine Victory"]
+  }
+]
+
+[
+ "_comment": "Mission 1 Difficulties"
   {
     "name": "Mission 1: Inferno [Minimal]",
     "region": "Mission 1: Inferno",
@@ -82,91 +650,602 @@
     "region": "Mission 1: Inferno",
     "category": ["Mission Difficulty"],
     "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 2 Difficulties"
+  {
+    "name": "Mission 2: Decapitation [Minimal]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Tactical] [Gene Seed]",
-    "region": "Mission 1: Inferno",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
+    "name": "Mission 2: Decapitation [Average]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Assault] [Gene Seed]",
-    "region": "Mission 1: Inferno",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
+    "name": "Mission 2: Decapitation [Substantial]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Vanguard] [Gene Seed]",
-    "region": "Mission 1: Inferno",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
+    "name": "Mission 2: Decapitation [Ruthless]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Bulwark] [Gene Seed]",
-    "region": "Mission 1: Inferno",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
+    "name": "Mission 2: Decapitation [Lethal]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Sniper] [Gene Seed]",
-    "region": "Mission 1: Inferno",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
+    "name": "Mission 2: Decapitation [Absolute]",
+    "region": "Mission 2: Decapitation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 3 Difficulties"
+  {
+    "name": "Mission 3: Vox Liberatis [Minimal]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Heavy] [Gene Seed]",
-    "region": "Mission 1: Inferno",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
+    "name": "Mission 3: Vox Liberatis [Average]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Techmarine] [Gene Seed]",
-    "region": "Mission 1: Inferno",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
+    "name": "Mission 3: Vox Liberatis [Substantial]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Tactical] [Armory Data]",
-    "region": "Mission 1: Inferno",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
+    "name": "Mission 3: Vox Liberatis [Ruthless]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Assault] [Armory Data]",
-    "region": "Mission 1: Inferno",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
+    "name": "Mission 3: Vox Liberatis [Lethal]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Vanguard] [Armory Data]",
-    "region": "Mission 1: Inferno",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
+    "name": "Mission 3: Vox Liberatis [Absolute]",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 4 Difficulties"
+  {
+    "name": "Mission 4: Reliquary [Minimal]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Bulwark] [Armory Data]",
-    "region": "Mission 1: Inferno",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
+    "name": "Mission 4: Reliquary [Average]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Sniper] [Armory Data]",
-    "region": "Mission 1: Inferno",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
+    "name": "Mission 4: Reliquary [Substantial]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Heavy] [Armory Data]",
-    "region": "Mission 1: Inferno",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
+    "name": "Mission 4: Reliquary [Ruthless]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
   {
-    "name": "Mission 1: Inferno [Techmarine] [Armory Data]",
-    "region": "Mission 1: Inferno",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
+    "name": "Mission 4: Reliquary [Lethal]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Mission Difficulty"],
+    "requires": ""
   },
+  {
+    "name": "Mission 4: Reliquary [Absolute]",
+    "region": "Mission 4: Reliquary",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 5 Difficulties"
+  {
+    "name": "Mission 5: Fall of Atreus [Minimal]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Average]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Substantial]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Ruthless]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Lethal]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 5: Fall of Atreus [Absolute]",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 6 Difficulties"
+  {
+    "name": "Mission 6: Ballistic Engine [Minimal]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Average]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Substantial]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Ruthless]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Lethal]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 6: Ballistic Engine [Absolute]",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 7 Difficulties"
+  {
+    "name": "Mission 7: Termination [Minimal]",
+    "region": "Mission 7: Termination",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 7: Termination [Average]",
+    "region": "Mission 7: Termination",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 7: Termination [Substantial]",
+    "region": "Mission 7: Termination",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 7: Termination [Ruthless]",
+    "region": "Mission 7: Termination",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 7: Termination [Lethal]",
+    "region": "Mission 7: Termination",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 7: Termination [Absolute]",
+    "region": "Mission 7: Termination",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 8 Difficulties"
+  {
+    "name": "Mission 8: Obelisk [Minimal]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 8: Obelisk [Average]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 8: Obelisk [Substantial]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 8: Obelisk [Ruthless]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 8: Obelisk [Lethal]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 8: Obelisk [Absolute]",
+    "region": "Mission 8: Obelisk",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 9 Difficulties"
+  {
+    "name": "Mission 9: Exfiltration [Minimal]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 9: Exfiltration [Average]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 9: Exfiltration [Substantial]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 9: Exfiltration [Ruthless]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 9: Exfiltration [Lethal]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 9: Exfiltration [Absolute]",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 10 Difficulties"
+  {
+    "name": "Mission 10: Vortex [Minimal]",
+    "region": "Mission 10: Vortex",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 10: Vortex [Average]",
+    "region": "Mission 10: Vortex",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 10: Vortex [Substantial]",
+    "region": "Mission 10: Vortex",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 10: Vortex [Ruthless]",
+    "region": "Mission 10: Vortex",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 10: Vortex [Lethal]",
+    "region": "Mission 10: Vortex",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 10: Vortex [Absolute]",
+    "region": "Mission 10: Vortex",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 11 Difficulties"
+  {
+    "name": "Mission 11: Reclamation [Minimal]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 11: Reclamation [Average]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 11: Reclamation [Substantial]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 11: Reclamation [Ruthless]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 11: Reclamation [Lethal]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 11: Reclamation [Absolute]",
+    "region": "Mission 11: Reclamation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Mission 12 Difficulties"
+  {
+    "name": "Mission 12: Disruption [Minimal]",
+    "region": "Mission 12: Disruption",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 12: Disruption [Average]",
+    "region": "Mission 12: Disruption",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 12: Disruption [Substantial]",
+    "region": "Mission 12: Disruption",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 12: Disruption [Ruthless]",
+    "region": "Mission 12: Disruption",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 12: Disruption [Lethal]",
+    "region": "Mission 12: Disruption",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 12: Disruption [Absolute]",
+    "region": "Mission 12: Disruption",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Gene Seeds"
+  {
+    "name": "Mission 1: Inferno Gene Seed",
+    "region": "Mission 1: Inferno",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation Gene Seed",
+    "region": "Mission 2: Decapitation",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 3: Vox Liberatis Gene Seed",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 4: Reliquary Gene Seed",
+    "region": "Mission 4: Reliquary",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 5: Fall of Atreus Gene Seed",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 6: Ballistic Engine Gene Seed",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 7: Termination Gene Seed",
+    "region": "Mission 7: Termination",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 8: Obelisk Gene Seed",
+    "region": "Mission 8: Obelisk",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 9: Exfiltration Gene Seed",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 10: Vortex Gene Seed",
+    "region": "Mission 10: Vortex",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 11: Reclamation Gene Seed",
+    "region": "Mission 11: Reclamation",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 12: Disruption Gene Seed",
+    "region": "Mission 12: Disruption",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  }
+]
+
+[
+ "_comment": "Armory Datas"
+  {
+    "name": "Mission 1: Inferno Armory Data",
+    "region": "Mission 1: Inferno",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 2: Decapitation Armory Data",
+    "region": "Mission 2: Decapitation",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 3: Vox Liberatis Armory Data",
+    "region": "Mission 3: Vox Liberatis",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 4: Reliquary Armory Data",
+    "region": "Mission 4: Reliquary",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 5: Fall of Atreus Armory Data",
+    "region": "Mission 5: Fall of Atreus",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 6: Ballistic Engine Armory Data",
+    "region": "Mission 6: Ballistic Engine",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 7: Termination Armory Data",
+    "region": "Mission 7: Termination",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 8: Obelisk Armory Data",
+    "region": "Mission 8: Obelisk",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 9: Exfiltration Armory Data",
+    "region": "Mission 9: Exfiltration",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 10: Vortex Armory Data",
+    "region": "Mission 10: Vortex",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 11: Reclamation Armory Data",
+    "region": "Mission 11: Reclamation",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 12: Disruption Armory Data",
+    "region": "Mission 12: Disruption",
+    "category": ["Armory Datas"],
+    "requires": ""
+  }
+]
+
+[
   {
     "name": "Mission 1: Inferno [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 1: Inferno",
@@ -616,174 +1695,6 @@
     "region": "Mission 1: Inferno",
     "category": ["Mission 1 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
-  },
-  {
-    "name": "Mission 2: Decapitation Clear",
-    "region": "Mission 2: Decapitation",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 2: Decapitation [Tactical]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Assault]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Vanguard]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Bulwark]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Sniper]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Heavy]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Techmarine]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Minimal]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 2: Decapitation [Average]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 2: Decapitation [Substantial]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 2: Decapitation [Ruthless]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 2: Decapitation [Lethal]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 2: Decapitation [Absolute]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 2: Decapitation [Tactical] [Gene Seed]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Assault] [Gene Seed]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Vanguard] [Gene Seed]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Bulwark] [Gene Seed]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Sniper] [Gene Seed]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Heavy] [Gene Seed]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Techmarine] [Gene Seed]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Tactical] [Armory Data]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Assault] [Armory Data]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Vanguard] [Armory Data]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Bulwark] [Armory Data]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Sniper] [Armory Data]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Heavy] [Armory Data]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 2: Decapitation [Techmarine] [Armory Data]",
-    "region": "Mission 2: Decapitation",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 2: Decapitation [Tactical] [Auto Bolt Rifle]",
@@ -1236,174 +2147,6 @@
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
-    "name": "Mission 3: Vox Liberatis Clear",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Tactical]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Assault]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Vanguard]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Bulwark]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Sniper]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Heavy]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Techmarine]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Minimal]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Average]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Substantial]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Ruthless]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Lethal]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Absolute]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Tactical] [Gene Seed]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Assault] [Gene Seed]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Vanguard] [Gene Seed]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Bulwark] [Gene Seed]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Sniper] [Gene Seed]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Heavy] [Gene Seed]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Techmarine] [Gene Seed]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Tactical] [Armory Data]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Assault] [Armory Data]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Vanguard] [Armory Data]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Bulwark] [Armory Data]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Sniper] [Armory Data]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Heavy] [Armory Data]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 3: Vox Liberatis [Techmarine] [Armory Data]",
-    "region": "Mission 3: Vox Liberatis",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
     "name": "Mission 3: Vox Liberatis [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 3: Vox Liberatis",
     "category": ["Mission 3 Primaries [Tactical]"],
@@ -1852,174 +2595,6 @@
     "region": "Mission 3: Vox Liberatis",
     "category": ["Mission 3 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
-  },
-  {
-    "name": "Mission 4: Reliquary Clear",
-    "region": "Mission 4: Reliquary",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 4: Reliquary [Tactical]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Assault]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Vanguard]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Bulwark]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Sniper]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Heavy]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Techmarine]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Minimal]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 4: Reliquary [Average]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 4: Reliquary [Substantial]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 4: Reliquary [Ruthless]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 4: Reliquary [Lethal]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 4: Reliquary [Absolute]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 4: Reliquary [Tactical] [Gene Seed]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Assault] [Gene Seed]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Vanguard] [Gene Seed]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Bulwark] [Gene Seed]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Sniper] [Gene Seed]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Heavy] [Gene Seed]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Techmarine] [Gene Seed]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Tactical] [Armory Data]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Assault] [Armory Data]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Vanguard] [Armory Data]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Bulwark] [Armory Data]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Sniper] [Armory Data]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Heavy] [Armory Data]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 4: Reliquary [Techmarine] [Armory Data]",
-    "region": "Mission 4: Reliquary",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 4: Reliquary [Tactical] [Auto Bolt Rifle]",
@@ -2472,174 +3047,6 @@
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
-    "name": "Mission 5: Fall of Atreus Clear",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Tactical]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Assault]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Vanguard]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Bulwark]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Sniper]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Heavy]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Techmarine]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Minimal]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Average]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Substantial]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Ruthless]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Lethal]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Absolute]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Tactical] [Gene Seed]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Assault] [Gene Seed]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Vanguard] [Gene Seed]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Bulwark] [Gene Seed]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Sniper] [Gene Seed]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Heavy] [Gene Seed]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Techmarine] [Gene Seed]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Tactical] [Armory Data]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Assault] [Armory Data]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Vanguard] [Armory Data]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Bulwark] [Armory Data]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Sniper] [Armory Data]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Heavy] [Armory Data]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 5: Fall of Atreus [Techmarine] [Armory Data]",
-    "region": "Mission 5: Fall of Atreus",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
     "name": "Mission 5: Fall of Atreus [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 5: Fall of Atreus",
     "category": ["Mission 5 Primaries [Tactical]"],
@@ -3088,174 +3495,6 @@
     "region": "Mission 5: Fall of Atreus",
     "category": ["Mission 5 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine Clear",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Tactical]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Assault]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Vanguard]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Bulwark]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Sniper]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Heavy]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Techmarine]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Minimal]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Average]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Substantial]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Ruthless]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Lethal]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Absolute]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Tactical] [Gene Seed]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Assault] [Gene Seed]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Vanguard] [Gene Seed]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Bulwark] [Gene Seed]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Sniper] [Gene Seed]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Heavy] [Gene Seed]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Techmarine] [Gene Seed]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Tactical] [Armory Data]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Assault] [Armory Data]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Vanguard] [Armory Data]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Bulwark] [Armory Data]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Sniper] [Armory Data]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Heavy] [Armory Data]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 6: Ballistic Engine [Techmarine] [Armory Data]",
-    "region": "Mission 6: Ballistic Engine",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 6: Ballistic Engine [Tactical] [Auto Bolt Rifle]",
@@ -3708,174 +3947,6 @@
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
-    "name": "Mission 7: Termination Clear",
-    "region": "Mission 7: Termination",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 7: Termination [Tactical]",
-    "region": "Mission 7: Termination",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Assault]",
-    "region": "Mission 7: Termination",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Vanguard]",
-    "region": "Mission 7: Termination",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Bulwark]",
-    "region": "Mission 7: Termination",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Sniper]",
-    "region": "Mission 7: Termination",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Heavy]",
-    "region": "Mission 7: Termination",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Techmarine]",
-    "region": "Mission 7: Termination",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Minimal]",
-    "region": "Mission 7: Termination",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 7: Termination [Average]",
-    "region": "Mission 7: Termination",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 7: Termination [Substantial]",
-    "region": "Mission 7: Termination",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 7: Termination [Ruthless]",
-    "region": "Mission 7: Termination",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 7: Termination [Lethal]",
-    "region": "Mission 7: Termination",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 7: Termination [Absolute]",
-    "region": "Mission 7: Termination",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 7: Termination [Tactical] [Gene Seed]",
-    "region": "Mission 7: Termination",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Assault] [Gene Seed]",
-    "region": "Mission 7: Termination",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Vanguard] [Gene Seed]",
-    "region": "Mission 7: Termination",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Bulwark] [Gene Seed]",
-    "region": "Mission 7: Termination",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Sniper] [Gene Seed]",
-    "region": "Mission 7: Termination",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Heavy] [Gene Seed]",
-    "region": "Mission 7: Termination",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Techmarine] [Gene Seed]",
-    "region": "Mission 7: Termination",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Tactical] [Armory Data]",
-    "region": "Mission 7: Termination",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Assault] [Armory Data]",
-    "region": "Mission 7: Termination",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Vanguard] [Armory Data]",
-    "region": "Mission 7: Termination",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Bulwark] [Armory Data]",
-    "region": "Mission 7: Termination",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Sniper] [Armory Data]",
-    "region": "Mission 7: Termination",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Heavy] [Armory Data]",
-    "region": "Mission 7: Termination",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 7: Termination [Techmarine] [Armory Data]",
-    "region": "Mission 7: Termination",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
     "name": "Mission 7: Termination [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 7: Termination",
     "category": ["Mission 7 Primaries [Tactical]"],
@@ -4324,174 +4395,6 @@
     "region": "Mission 7: Termination",
     "category": ["Mission 7 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
-  },
-  {
-    "name": "Mission 8: Obelisk Clear",
-    "region": "Mission 8: Obelisk",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 8: Obelisk [Tactical]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Assault]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Vanguard]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Bulwark]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Sniper]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Heavy]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Techmarine]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Minimal]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 8: Obelisk [Average]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 8: Obelisk [Substantial]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 8: Obelisk [Ruthless]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 8: Obelisk [Lethal]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 8: Obelisk [Absolute]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 8: Obelisk [Tactical] [Gene Seed]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Assault] [Gene Seed]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Vanguard] [Gene Seed]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Bulwark] [Gene Seed]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Sniper] [Gene Seed]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Heavy] [Gene Seed]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Techmarine] [Gene Seed]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Tactical] [Armory Data]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Assault] [Armory Data]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Vanguard] [Armory Data]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Bulwark] [Armory Data]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Sniper] [Armory Data]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Heavy] [Armory Data]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 8: Obelisk [Techmarine] [Armory Data]",
-    "region": "Mission 8: Obelisk",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 8: Obelisk [Tactical] [Auto Bolt Rifle]",
@@ -4944,174 +4847,6 @@
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
-    "name": "Mission 9: Exfiltration Clear",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 9: Exfiltration [Tactical]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Assault]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Vanguard]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Bulwark]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Sniper]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Heavy]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Techmarine]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Minimal]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 9: Exfiltration [Average]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 9: Exfiltration [Substantial]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 9: Exfiltration [Ruthless]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 9: Exfiltration [Lethal]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 9: Exfiltration [Absolute]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 9: Exfiltration [Tactical] [Gene Seed]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Assault] [Gene Seed]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Vanguard] [Gene Seed]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Bulwark] [Gene Seed]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Sniper] [Gene Seed]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Heavy] [Gene Seed]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Techmarine] [Gene Seed]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Tactical] [Armory Data]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Assault] [Armory Data]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Vanguard] [Armory Data]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Bulwark] [Armory Data]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Sniper] [Armory Data]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Heavy] [Armory Data]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 9: Exfiltration [Techmarine] [Armory Data]",
-    "region": "Mission 9: Exfiltration",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
     "name": "Mission 9: Exfiltration [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 9: Exfiltration",
     "category": ["Mission 9 Primaries [Tactical]"],
@@ -5560,174 +5295,6 @@
     "region": "Mission 9: Exfiltration",
     "category": ["Mission 9 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
-  },
-  {
-    "name": "Mission 10: Vortex Clear",
-    "region": "Mission 10: Vortex",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 10: Vortex [Tactical]",
-    "region": "Mission 10: Vortex",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Assault]",
-    "region": "Mission 10: Vortex",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Vanguard]",
-    "region": "Mission 10: Vortex",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Bulwark]",
-    "region": "Mission 10: Vortex",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Sniper]",
-    "region": "Mission 10: Vortex",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Heavy]",
-    "region": "Mission 10: Vortex",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Techmarine]",
-    "region": "Mission 10: Vortex",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Minimal]",
-    "region": "Mission 10: Vortex",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 10: Vortex [Average]",
-    "region": "Mission 10: Vortex",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 10: Vortex [Substantial]",
-    "region": "Mission 10: Vortex",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 10: Vortex [Ruthless]",
-    "region": "Mission 10: Vortex",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 10: Vortex [Lethal]",
-    "region": "Mission 10: Vortex",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 10: Vortex [Absolute]",
-    "region": "Mission 10: Vortex",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 10: Vortex [Tactical] [Gene Seed]",
-    "region": "Mission 10: Vortex",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Assault] [Gene Seed]",
-    "region": "Mission 10: Vortex",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Vanguard] [Gene Seed]",
-    "region": "Mission 10: Vortex",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Bulwark] [Gene Seed]",
-    "region": "Mission 10: Vortex",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Sniper] [Gene Seed]",
-    "region": "Mission 10: Vortex",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Heavy] [Gene Seed]",
-    "region": "Mission 10: Vortex",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Techmarine] [Gene Seed]",
-    "region": "Mission 10: Vortex",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Tactical] [Armory Data]",
-    "region": "Mission 10: Vortex",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Assault] [Armory Data]",
-    "region": "Mission 10: Vortex",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Vanguard] [Armory Data]",
-    "region": "Mission 10: Vortex",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Bulwark] [Armory Data]",
-    "region": "Mission 10: Vortex",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Sniper] [Armory Data]",
-    "region": "Mission 10: Vortex",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Heavy] [Armory Data]",
-    "region": "Mission 10: Vortex",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 10: Vortex [Techmarine] [Armory Data]",
-    "region": "Mission 10: Vortex",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 10: Vortex [Tactical] [Auto Bolt Rifle]",
@@ -6180,174 +5747,6 @@
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
-    "name": "Mission 11: Reclamation Clear",
-    "region": "Mission 11: Reclamation",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 11: Reclamation [Tactical]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Assault]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Vanguard]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Bulwark]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Sniper]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Heavy]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Techmarine]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Minimal]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 11: Reclamation [Average]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 11: Reclamation [Substantial]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 11: Reclamation [Ruthless]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 11: Reclamation [Lethal]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 11: Reclamation [Absolute]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 11: Reclamation [Tactical] [Gene Seed]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Assault] [Gene Seed]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Vanguard] [Gene Seed]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Bulwark] [Gene Seed]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Sniper] [Gene Seed]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Heavy] [Gene Seed]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Techmarine] [Gene Seed]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Tactical] [Armory Data]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Assault] [Armory Data]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Vanguard] [Armory Data]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Bulwark] [Armory Data]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Sniper] [Armory Data]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Heavy] [Armory Data]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 11: Reclamation [Techmarine] [Armory Data]",
-    "region": "Mission 11: Reclamation",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
     "name": "Mission 11: Reclamation [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 11: Reclamation",
     "category": ["Mission 11 Primaries [Tactical]"],
@@ -6796,145 +6195,6 @@
     "region": "Mission 11: Reclamation",
     "category": ["Mission 11 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
-  },
-  {
-    "name": "Mission 12: Disruption Clear",
-    "region": "Mission 12: Disruption",
-    "category": ["Mission Completion"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 12: Disruption [Tactical]",
-    "region": "Mission 12: Disruption",
-    "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|",
-    "place_item": ["Tactical Victory"]
-  },
-  {
-    "name": "Mission 12: Disruption [Assault]",
-    "region": "Mission 12: Disruption",
-    "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|",
-    "place_item": ["Assault Victory"]
-  },
-  {
-    "name": "Mission 12: Disruption [Vanguard]",
-    "region": "Mission 12: Disruption",
-    "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|",
-    "place_item": ["Vanguard Victory"]
-  },
-  {
-    "name": "Mission 12: Disruption [Bulwark]",
-    "region": "Mission 12: Disruption",
-    "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|",
-    "place_item": ["Bulwark Victory"]
-  },
-  {
-    "name": "Mission 12: Disruption [Sniper]",
-    "region": "Mission 12: Disruption",
-    "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|",
-    "place_item": ["Sniper Victory"]
-  },
-  {
-    "name": "Mission 12: Disruption [Heavy]",
-    "region": "Mission 12: Disruption",
-    "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|",
-    "place_item": ["Heavy Victory"]
-  },
-  {
-    "name": "Mission 12: Disruption [Techmarine]",
-    "region": "Mission 12: Disruption",
-    "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|",
-    "place_item": ["Techmarine Victory"]
-  },
-  {
-    "name": "Mission 12: Disruption [Minimal]",
-    "region": "Mission 12: Disruption",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 12: Disruption [Average]",
-    "region": "Mission 12: Disruption",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 12: Disruption [Substantial]",
-    "region": "Mission 12: Disruption",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 12: Disruption [Ruthless]",
-    "region": "Mission 12: Disruption",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 12: Disruption [Lethal]",
-    "region": "Mission 12: Disruption",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 12: Disruption [Absolute]",
-    "region": "Mission 12: Disruption",
-    "category": ["Mission Difficulty"],
-    "requires": ""
-  },
-  {
-    "name": "Mission 12: Disruption [Tactical] [Gene Seed]",
-    "region": "Mission 12: Disruption",
-    "category": ["Tactical Gene Seed"],
-    "requires": "|Tactical Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Assault] [Gene Seed]",
-    "region": "Mission 12: Disruption",
-    "category": ["Assault Gene Seed"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Vanguard] [Gene Seed]",
-    "region": "Mission 12: Disruption",
-    "category": ["Vanguard Gene Seed"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Bulwark] [Gene Seed]",
-    "region": "Mission 12: Disruption",
-    "category": ["Bulwark Gene Seed"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Sniper] [Gene Seed]",
-    "region": "Mission 12: Disruption",
-    "category": ["Sniper Gene Seed"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Heavy] [Gene Seed]",
-    "region": "Mission 12: Disruption",
-    "category": ["Heavy Gene Seed"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Techmarine] [Gene Seed]",
-    "region": "Mission 12: Disruption",
-    "category": ["Techmarine Gene Seed"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Tactical] [Armory Data]",
-    "region": "Mission 12: Disruption",
-    "category": ["Tactical Armory Data"],
-    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 12: Disruption [Assault] [Armory Data]",

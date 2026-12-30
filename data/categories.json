@@ -18,72 +18,12 @@
 
   "Mission Class Weapon Conpletion": {},
 
-  "Tactical Gene Seed": {
+  "Gene Seeds": {
     "yaml_option": [
       "enable_gene_seed_sanity"
     ]
   },
-  "Assault Gene Seed": {
-    "yaml_option": [
-      "enable_gene_seed_sanity"
-    ]
-  },
-  "Vanguard Gene Seed": {
-    "yaml_option": [
-      "enable_gene_seed_sanity"
-    ]
-  },
-  "Bulwark Gene Seed": {
-    "yaml_option": [
-      "enable_gene_seed_sanity"
-    ]
-  },
-  "Sniper Gene Seed": {
-    "yaml_option": [
-      "enable_gene_seed_sanity"
-    ]
-  },
-  "Heavy Gene Seed": {
-    "yaml_option": [
-      "enable_gene_seed_sanity"
-    ]
-  },
-  "Techmarine Gene Seed": {
-    "yaml_option": [
-      "enable_gene_seed_sanity"
-    ]
-  },
-  "Tactical Armory Data": {
-    "yaml_option": [
-      "enable_armory_data_sanity"
-    ]
-  },
-  "Assault Armory Data": {
-    "yaml_option": [
-      "enable_armory_data_sanity"
-    ]
-  },
-  "Vanguard Armory Data": {
-    "yaml_option": [
-      "enable_armory_data_sanity"
-    ]
-  },
-  "Bulwark Armory Data": {
-    "yaml_option": [
-      "enable_armory_data_sanity"
-    ]
-  },
-  "Sniper Armory Data": {
-    "yaml_option": [
-      "enable_armory_data_sanity"
-    ]
-  },
-  "Heavy Armory Data": {
-    "yaml_option": [
-      "enable_armory_data_sanity"
-    ]
-  },
-  "Techmarine Armory Data": {
+  "Armory Datas": {
     "yaml_option": [
       "enable_armory_data_sanity"
     ]
@@ -96,256 +36,1264 @@
   "Sniper Missions": {},
   "Heavy Missions": {},
   "Techmarine Missions": {},
-  "Mission 1 Primaries [Tactical]": {},
-  "Mission 1 Primaries [Assault]": {},
-  "Mission 1 Primaries [Vanguard]": {},
-  "Mission 1 Primaries [Bulwark]": {},
-  "Mission 1 Primaries [Sniper]": {},
-  "Mission 1 Primaries [Heavy]": {},
-  "Mission 1 Primaries [Techmarine]": {},
-  "Mission 1 Secondaries [Tactical]": {},
-  "Mission 1 Secondaries [Assault]": {},
-  "Mission 1 Secondaries [Vanguard]": {},
-  "Mission 1 Secondaries [Bulwark]": {},
-  "Mission 1 Secondaries [Sniper]": {},
-  "Mission 1 Secondaries [Heavy]": {},
-  "Mission 1 Secondaries [Techmarine]": {},
-  "Mission 1 Melees [Tactical]": {},
-  "Mission 1 Melees [Assault]": {},
-  "Mission 1 Melees [Vanguard]": {},
-  "Mission 1 Melees [Bulwark]": {},
-  "Mission 1 Melees [Sniper]": {},
-  "Mission 1 Melees [Heavy]": {},
-  "Mission 1 Melees [Techmarine]": {},
-  "Mission 2 Primaries [Tactical]": {},
-  "Mission 2 Primaries [Assault]": {},
-  "Mission 2 Primaries [Vanguard]": {},
-  "Mission 2 Primaries [Bulwark]": {},
-  "Mission 2 Primaries [Sniper]": {},
-  "Mission 2 Primaries [Heavy]": {},
-  "Mission 2 Primaries [Techmarine]": {},
-  "Mission 2 Secondaries [Tactical]": {},
-  "Mission 2 Secondaries [Assault]": {},
-  "Mission 2 Secondaries [Vanguard]": {},
-  "Mission 2 Secondaries [Bulwark]": {},
-  "Mission 2 Secondaries [Sniper]": {},
-  "Mission 2 Secondaries [Heavy]": {},
-  "Mission 2 Secondaries [Techmarine]": {},
-  "Mission 2 Melees [Tactical]": {},
-  "Mission 2 Melees [Assault]": {},
-  "Mission 2 Melees [Vanguard]": {},
-  "Mission 2 Melees [Bulwark]": {},
-  "Mission 2 Melees [Sniper]": {},
-  "Mission 2 Melees [Heavy]": {},
-  "Mission 2 Melees [Techmarine]": {},
-  "Mission 3 Primaries [Tactical]": {},
-  "Mission 3 Primaries [Assault]": {},
-  "Mission 3 Primaries [Vanguard]": {},
-  "Mission 3 Primaries [Bulwark]": {},
-  "Mission 3 Primaries [Sniper]": {},
-  "Mission 3 Primaries [Heavy]": {},
-  "Mission 3 Primaries [Techmarine]": {},
-  "Mission 3 Secondaries [Tactical]": {},
-  "Mission 3 Secondaries [Assault]": {},
-  "Mission 3 Secondaries [Vanguard]": {},
-  "Mission 3 Secondaries [Bulwark]": {},
-  "Mission 3 Secondaries [Sniper]": {},
-  "Mission 3 Secondaries [Heavy]": {},
-  "Mission 3 Secondaries [Techmarine]": {},
-  "Mission 3 Melees [Tactical]": {},
-  "Mission 3 Melees [Assault]": {},
-  "Mission 3 Melees [Vanguard]": {},
-  "Mission 3 Melees [Bulwark]": {},
-  "Mission 3 Melees [Sniper]": {},
-  "Mission 3 Melees [Heavy]": {},
-  "Mission 3 Melees [Techmarine]": {},
-  "Mission 4 Primaries [Tactical]": {},
-  "Mission 4 Primaries [Assault]": {},
-  "Mission 4 Primaries [Vanguard]": {},
-  "Mission 4 Primaries [Bulwark]": {},
-  "Mission 4 Primaries [Sniper]": {},
-  "Mission 4 Primaries [Heavy]": {},
-  "Mission 4 Primaries [Techmarine]": {},
-  "Mission 4 Secondaries [Tactical]": {},
-  "Mission 4 Secondaries [Assault]": {},
-  "Mission 4 Secondaries [Vanguard]": {},
-  "Mission 4 Secondaries [Bulwark]": {},
-  "Mission 4 Secondaries [Sniper]": {},
-  "Mission 4 Secondaries [Heavy]": {},
-  "Mission 4 Secondaries [Techmarine]": {},
-  "Mission 4 Melees [Tactical]": {},
-  "Mission 4 Melees [Assault]": {},
-  "Mission 4 Melees [Vanguard]": {},
-  "Mission 4 Melees [Bulwark]": {},
-  "Mission 4 Melees [Sniper]": {},
-  "Mission 4 Melees [Heavy]": {},
-  "Mission 4 Melees [Techmarine]": {},
-  "Mission 5 Primaries [Tactical]": {},
-  "Mission 5 Primaries [Assault]": {},
-  "Mission 5 Primaries [Vanguard]": {},
-  "Mission 5 Primaries [Bulwark]": {},
-  "Mission 5 Primaries [Sniper]": {},
-  "Mission 5 Primaries [Heavy]": {},
-  "Mission 5 Primaries [Techmarine]": {},
-  "Mission 5 Secondaries [Tactical]": {},
-  "Mission 5 Secondaries [Assault]": {},
-  "Mission 5 Secondaries [Vanguard]": {},
-  "Mission 5 Secondaries [Bulwark]": {},
-  "Mission 5 Secondaries [Sniper]": {},
-  "Mission 5 Secondaries [Heavy]": {},
-  "Mission 5 Secondaries [Techmarine]": {},
-  "Mission 5 Melees [Tactical]": {},
-  "Mission 5 Melees [Assault]": {},
-  "Mission 5 Melees [Vanguard]": {},
-  "Mission 5 Melees [Bulwark]": {},
-  "Mission 5 Melees [Sniper]": {},
-  "Mission 5 Melees [Heavy]": {},
-  "Mission 5 Melees [Techmarine]": {},
-  "Mission 6 Primaries [Tactical]": {},
-  "Mission 6 Primaries [Assault]": {},
-  "Mission 6 Primaries [Vanguard]": {},
-  "Mission 6 Primaries [Bulwark]": {},
-  "Mission 6 Primaries [Sniper]": {},
-  "Mission 6 Primaries [Heavy]": {},
-  "Mission 6 Primaries [Techmarine]": {},
-  "Mission 6 Secondaries [Tactical]": {},
-  "Mission 6 Secondaries [Assault]": {},
-  "Mission 6 Secondaries [Vanguard]": {},
-  "Mission 6 Secondaries [Bulwark]": {},
-  "Mission 6 Secondaries [Sniper]": {},
-  "Mission 6 Secondaries [Heavy]": {},
-  "Mission 6 Secondaries [Techmarine]": {},
-  "Mission 6 Melees [Tactical]": {},
-  "Mission 6 Melees [Assault]": {},
-  "Mission 6 Melees [Vanguard]": {},
-  "Mission 6 Melees [Bulwark]": {},
-  "Mission 6 Melees [Sniper]": {},
-  "Mission 6 Melees [Heavy]": {},
-  "Mission 6 Melees [Techmarine]": {},
-  "Mission 7 Primaries [Tactical]": {},
-  "Mission 7 Primaries [Assault]": {},
-  "Mission 7 Primaries [Vanguard]": {},
-  "Mission 7 Primaries [Bulwark]": {},
-  "Mission 7 Primaries [Sniper]": {},
-  "Mission 7 Primaries [Heavy]": {},
-  "Mission 7 Primaries [Techmarine]": {},
-  "Mission 7 Secondaries [Tactical]": {},
-  "Mission 7 Secondaries [Assault]": {},
-  "Mission 7 Secondaries [Vanguard]": {},
-  "Mission 7 Secondaries [Bulwark]": {},
-  "Mission 7 Secondaries [Sniper]": {},
-  "Mission 7 Secondaries [Heavy]": {},
-  "Mission 7 Secondaries [Techmarine]": {},
-  "Mission 7 Melees [Tactical]": {},
-  "Mission 7 Melees [Assault]": {},
-  "Mission 7 Melees [Vanguard]": {},
-  "Mission 7 Melees [Bulwark]": {},
-  "Mission 7 Melees [Sniper]": {},
-  "Mission 7 Melees [Heavy]": {},
-  "Mission 7 Melees [Techmarine]": {},
-  "Mission 8 Primaries [Tactical]": {},
-  "Mission 8 Primaries [Assault]": {},
-  "Mission 8 Primaries [Vanguard]": {},
-  "Mission 8 Primaries [Bulwark]": {},
-  "Mission 8 Primaries [Sniper]": {},
-  "Mission 8 Primaries [Heavy]": {},
-  "Mission 8 Primaries [Techmarine]": {},
-  "Mission 8 Secondaries [Tactical]": {},
-  "Mission 8 Secondaries [Assault]": {},
-  "Mission 8 Secondaries [Vanguard]": {},
-  "Mission 8 Secondaries [Bulwark]": {},
-  "Mission 8 Secondaries [Sniper]": {},
-  "Mission 8 Secondaries [Heavy]": {},
-  "Mission 8 Secondaries [Techmarine]": {},
-  "Mission 8 Melees [Tactical]": {},
-  "Mission 8 Melees [Assault]": {},
-  "Mission 8 Melees [Vanguard]": {},
-  "Mission 8 Melees [Bulwark]": {},
-  "Mission 8 Melees [Sniper]": {},
-  "Mission 8 Melees [Heavy]": {},
-  "Mission 8 Melees [Techmarine]": {},
-  "Mission 9 Primaries [Tactical]": {},
-  "Mission 9 Primaries [Assault]": {},
-  "Mission 9 Primaries [Vanguard]": {},
-  "Mission 9 Primaries [Bulwark]": {},
-  "Mission 9 Primaries [Sniper]": {},
-  "Mission 9 Primaries [Heavy]": {},
-  "Mission 9 Primaries [Techmarine]": {},
-  "Mission 9 Secondaries [Tactical]": {},
-  "Mission 9 Secondaries [Assault]": {},
-  "Mission 9 Secondaries [Vanguard]": {},
-  "Mission 9 Secondaries [Bulwark]": {},
-  "Mission 9 Secondaries [Sniper]": {},
-  "Mission 9 Secondaries [Heavy]": {},
-  "Mission 9 Secondaries [Techmarine]": {},
-  "Mission 9 Melees [Tactical]": {},
-  "Mission 9 Melees [Assault]": {},
-  "Mission 9 Melees [Vanguard]": {},
-  "Mission 9 Melees [Bulwark]": {},
-  "Mission 9 Melees [Sniper]": {},
-  "Mission 9 Melees [Heavy]": {},
-  "Mission 9 Melees [Techmarine]": {},
-  "Mission 10 Primaries [Tactical]": {},
-  "Mission 10 Primaries [Assault]": {},
-  "Mission 10 Primaries [Vanguard]": {},
-  "Mission 10 Primaries [Bulwark]": {},
-  "Mission 10 Primaries [Sniper]": {},
-  "Mission 10 Primaries [Heavy]": {},
-  "Mission 10 Primaries [Techmarine]": {},
-  "Mission 10 Secondaries [Tactical]": {},
-  "Mission 10 Secondaries [Assault]": {},
-  "Mission 10 Secondaries [Vanguard]": {},
-  "Mission 10 Secondaries [Bulwark]": {},
-  "Mission 10 Secondaries [Sniper]": {},
-  "Mission 10 Secondaries [Heavy]": {},
-  "Mission 10 Secondaries [Techmarine]": {},
-  "Mission 10 Melees [Tactical]": {},
-  "Mission 10 Melees [Assault]": {},
-  "Mission 10 Melees [Vanguard]": {},
-  "Mission 10 Melees [Bulwark]": {},
-  "Mission 10 Melees [Sniper]": {},
-  "Mission 10 Melees [Heavy]": {},
-  "Mission 10 Melees [Techmarine]": {},
-  "Mission 11 Primaries [Tactical]": {},
-  "Mission 11 Primaries [Assault]": {},
-  "Mission 11 Primaries [Vanguard]": {},
-  "Mission 11 Primaries [Bulwark]": {},
-  "Mission 11 Primaries [Sniper]": {},
-  "Mission 11 Primaries [Heavy]": {},
-  "Mission 11 Primaries [Techmarine]": {},
-  "Mission 11 Secondaries [Tactical]": {},
-  "Mission 11 Secondaries [Assault]": {},
-  "Mission 11 Secondaries [Vanguard]": {},
-  "Mission 11 Secondaries [Bulwark]": {},
-  "Mission 11 Secondaries [Sniper]": {},
-  "Mission 11 Secondaries [Heavy]": {},
-  "Mission 11 Secondaries [Techmarine]": {},
-  "Mission 11 Melees [Tactical]": {},
-  "Mission 11 Melees [Assault]": {},
-  "Mission 11 Melees [Vanguard]": {},
-  "Mission 11 Melees [Bulwark]": {},
-  "Mission 11 Melees [Sniper]": {},
-  "Mission 11 Melees [Heavy]": {},
-  "Mission 11 Melees [Techmarine]": {},
-  "Mission 12 Primaries [Tactical]": {},
-  "Mission 12 Primaries [Assault]": {},
-  "Mission 12 Primaries [Vanguard]": {},
-  "Mission 12 Primaries [Bulwark]": {},
-  "Mission 12 Primaries [Sniper]": {},
-  "Mission 12 Primaries [Heavy]": {},
-  "Mission 12 Primaries [Techmarine]": {},
-  "Mission 12 Secondaries [Tactical]": {},
-  "Mission 12 Secondaries [Assault]": {},
-  "Mission 12 Secondaries [Vanguard]": {},
-  "Mission 12 Secondaries [Bulwark]": {},
-  "Mission 12 Secondaries [Sniper]": {},
-  "Mission 12 Secondaries [Heavy]": {},
-  "Mission 12 Secondaries [Techmarine]": {},
-  "Mission 12 Melees [Tactical]": {},
-  "Mission 12 Melees [Assault]": {},
-  "Mission 12 Melees [Vanguard]": {},
-  "Mission 12 Melees [Bulwark]": {},
-  "Mission 12 Melees [Sniper]": {},
-  "Mission 12 Melees [Heavy]": {},
-  "Mission 12 Melees [Techmarine]": {}
+  "Mission 1 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 1 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 2 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 3 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 4 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 5 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 6 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 7 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 8 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 9 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 10 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 11 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 12 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  }
 }
