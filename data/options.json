@@ -61,12 +61,12 @@
 			"default": false,
 			"group": "Additional Checks"
 		},
-        "goal": {
+        "class_clears_amount": {
             "description": [
                 "How many classes to clear the latest mission with to unlock goal."
 
             ],
-			"display_name": "Class Clears"
+			"display_name": "Class Clears",
             "type": "Range",
             "range_start": 1,
 			"range_end": 7,
