@@ -142,7 +142,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|",
-    "place_item": ["Tactical Victory"]
+    "place_item": ["Victory"]
   },
   {
     "name": "Mission 1: Inferno [Assault]",
@@ -215,7 +215,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|",
-    "place_item": ["Assault Victory"]
+    "place_item": ["Victory"]
   },
   {
     "name": "Mission 1: Inferno [Vanguard]",
@@ -288,7 +288,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|",
-    "place_item": ["Vanguard Victory"]
+    "place_item": ["Victory"]
   },
   {
     "name": "Mission 1: Inferno [Bulwark]",
@@ -361,7 +361,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|",
-    "place_item": ["Bulwark Victory"]
+    "place_item": ["Victory"]
   },
   {
     "name": "Mission 1: Inferno [Sniper]",
@@ -434,7 +434,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|",
-    "place_item": ["Sniper Victory"]
+    "place_item": ["Victory"]
   },
   {
     "name": "Mission 1: Inferno [Heavy]",
@@ -507,7 +507,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|",
-    "place_item": ["Heavy Victory"]
+    "place_item": ["Victory"]
   },
   {
     "name": "Mission 1: Inferno [Techmarine]",
@@ -580,7 +580,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|",
-    "place_item": ["Techmarine Victory"]
+    "place_item": ["Victory"]
   },
   {
     "name": "Mission 1: Inferno [Minimal]",
@@ -6596,7 +6596,7 @@
   },
   {
     "name": "Goal",
-    "requires": "{OptionCount(Class_Victories, class_clears_amount)}",
+    "requires": "{OptionCount(Victory, class_clears_amount)}",
     "victory": true,
     "category": ["GOAL"]
   }

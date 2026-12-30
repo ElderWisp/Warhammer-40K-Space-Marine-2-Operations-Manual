@@ -258,44 +258,8 @@
     "progression": true
   },
   {
-    "count": 1,
-    "name": "Tactical Victory",
-    "progression": true,
-    "category": ["Class_Victories"]
-  },
-  {
-    "count": 1,
-    "name": "Assault Victory",
-    "progression": true,
-    "category": ["Class_Victories"]
-  },
-  {
-    "count": 1,
-    "name": "Vanguard Victory",
-    "progression": true,
-    "category": ["Class_Victories"]
-  },
-  {
-    "count": 1,
-    "name": "Bulwark Victory",
-    "progression": true,
-    "category": ["Class_Victories"]
-  },
-  {
-    "count": 1,
-    "name": "Sniper Victory",
-    "progression": true,
-    "category": ["Class_Victories"]
-  },
-  {
-    "count": 1,
-    "name": "Heavy Victory",
-    "progression": true,
-    "category": ["Class_Victories"]
-  },
-  {
-    "count": 1,
-    "name": "Techmarine Victory",
+    "count": 7,
+    "name": "Victory",
     "progression": true,
     "category": ["Class_Victories"]
   }
