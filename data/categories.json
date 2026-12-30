@@ -4,7 +4,7 @@
       "enable_difficulty_sanity"
     ]
   },
-  "Class Unlocks": {
+  "GOAL": {
 	  "yaml_option":[
 	  "class_clears_amount"
 	  ]
@@ -32,7 +32,7 @@
       "enable_armory_data_sanity"
     ]
   },
-  "Class Victories": {},
+  "Class_Victories": {},
   "Tactical Missions": {},
   "Assault Missions": {},
   "Vanguard Missions": {},

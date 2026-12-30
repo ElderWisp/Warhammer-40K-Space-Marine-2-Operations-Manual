@@ -6596,8 +6596,8 @@
   },
   {
     "name": "Goal",
-    "requires": "",
+    "requires": "{OptionCount(Class_Victories, class_clears_amount)}",
     "victory": true,
-    "category": ["Class Victories"]
+    "category": ["GOAL"]
   }
 ]
