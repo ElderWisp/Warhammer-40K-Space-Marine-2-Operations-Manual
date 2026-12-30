@@ -4,7 +4,11 @@
       "enable_difficulty_sanity"
     ]
   },
-  "Class Unlocks": {},
+  "Class Unlocks": {
+	  "yaml_option":[
+	  "class_clear_amount"
+	  ]
+  },
 
   "Mission Unlocks": {},
 
