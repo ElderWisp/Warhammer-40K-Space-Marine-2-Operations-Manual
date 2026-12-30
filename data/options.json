@@ -70,6 +70,7 @@
             "type": "Range",
             "range_start": 1,
 			"range_end": 7,
+			"default": 7,
             "group": "Goal"
 
         }
