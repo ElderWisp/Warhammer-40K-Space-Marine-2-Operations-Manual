@@ -72,9 +72,6 @@
     "category": ["Mission Completion"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission Clears [Tactical]",
   {
     "name": "Mission 1: Inferno [Tactical]",
@@ -149,9 +146,6 @@
     "requires": "|Tactical Class Unlock|",
     "place_item": ["Tactical Victory"]
   }
-]
-
-[
  "_comment": "Mission Clears [Assault]",
   {
     "name": "Mission 1: Inferno [Assault]",
@@ -226,9 +220,6 @@
     "requires": "|Assault Class Unlock|",
     "place_item": ["Assault Victory"]
   }
-]
-
-[
  "_comment": "Mission Clears [Vanguard]",
   {
     "name": "Mission 1: Inferno [Vanguard]",
@@ -303,9 +294,6 @@
     "requires": "|Vanguard Class Unlock|",
     "place_item": ["Vanguard Victory"]
   }
-]
-
-[
  "_comment": "Mission Clears [Bulwark]",
   {
     "name": "Mission 1: Inferno [Bulwark]",
@@ -380,9 +368,6 @@
     "requires": "|Bulwark Class Unlock|",
     "place_item": ["Bulwark Victory"]
   }
-]
-
-[
  "_comment": "Mission Clears [Sniper]",
   {
     "name": "Mission 1: Inferno [Sniper]",
@@ -457,9 +442,6 @@
     "requires": "|Sniper Class Unlock|",
     "place_item": ["Sniper Victory"]
   }
-]
-
-[
  "_comment": "Mission Clears [Heavy]",
   {
     "name": "Mission 1: Inferno [Heavy]",
@@ -534,9 +516,6 @@
     "requires": "|Heavy Class Unlock|",
     "place_item": ["Heavy Victory"]
   }
-]
-
-[
  "_comment": "Mission Clears [Techmarine]",
   {
     "name": "Mission 1: Inferno [Techmarine]",
@@ -611,9 +590,6 @@
     "requires": "|Techmarine Class Unlock|",
     "place_item": ["Techmarine Victory"]
   }
-]
-
-[
  "_comment": "Mission 1 Difficulties",
   {
     "name": "Mission 1: Inferno [Minimal]",
@@ -651,9 +627,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 2 Difficulties",
   {
     "name": "Mission 2: Decapitation [Minimal]",
@@ -691,9 +664,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 3 Difficulties",
   {
     "name": "Mission 3: Vox Liberatis [Minimal]",
@@ -731,9 +701,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 4 Difficulties",
   {
     "name": "Mission 4: Reliquary [Minimal]",
@@ -771,9 +738,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 5 Difficulties",
   {
     "name": "Mission 5: Fall of Atreus [Minimal]",
@@ -811,9 +775,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 6 Difficulties",
   {
     "name": "Mission 6: Ballistic Engine [Minimal]",
@@ -851,9 +812,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 7 Difficulties",
   {
     "name": "Mission 7: Termination [Minimal]",
@@ -891,9 +849,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 8 Difficulties",
   {
     "name": "Mission 8: Obelisk [Minimal]",
@@ -931,9 +886,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 9 Difficulties",
   {
     "name": "Mission 9: Exfiltration [Minimal]",
@@ -971,9 +923,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 10 Difficulties",
   {
     "name": "Mission 10: Vortex [Minimal]",
@@ -1011,9 +960,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 11 Difficulties",
   {
     "name": "Mission 11: Reclamation [Minimal]",
@@ -1051,9 +997,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission 12 Difficulties",
   {
     "name": "Mission 12: Disruption [Minimal]",
@@ -1091,9 +1034,6 @@
     "category": ["Mission Difficulty"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Gene Seeds",
   {
     "name": "Mission 1: Inferno Gene Seed",
@@ -1167,9 +1107,6 @@
     "category": ["Gene Seeds"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Armory Datas",
   {
     "name": "Mission 1: Inferno Armory Data",
@@ -1243,9 +1180,6 @@
     "category": ["Armory Datas"],
     "requires": ""
   }
-]
-
-[
   {
     "name": "Mission 1: Inferno [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 1: Inferno",
