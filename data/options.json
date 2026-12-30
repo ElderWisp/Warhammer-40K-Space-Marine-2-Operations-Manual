@@ -63,14 +63,13 @@
 		},
         "goal": {
             "description": [
-                "The goal for the archipelago."
+                "How many classes to clear the latest mission with to unlock goal."
 
             ],
-            "type": "Choice",
-            "values": {
-                "Clear Mission 12 as Every Class": 0
-            },
-            "hidden": true
+            "type": "Range",
+            "range_start": 1,
+			"range_end": 7,
+            "group": "Goal"
 
         }
     }
