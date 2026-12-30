@@ -72,9 +72,6 @@
     "category": ["Mission Completion"],
     "requires": ""
   }
-]
-
-[
  "_comment": "Mission Clears [Tactical]",
   {
     "name": "Mission 1: Inferno [Tactical]",
