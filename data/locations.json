@@ -1,5 +1,4 @@
 [
- "_comment": "Mission Clears [All Class]"
   {
     "name": "Mission 1: Inferno Clear",
     "region": "Mission 1: Inferno",
@@ -71,11 +70,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Mission Completion"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission Clears [Tactical]"
+  },
   {
     "name": "Mission 1: Inferno [Tactical]",
     "region": "Mission 1: Inferno",
@@ -148,11 +143,7 @@
     "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|",
     "place_item": ["Tactical Victory"]
-  }
-]
-
-[
- "_comment": "Mission Clears [Assault]"
+  },
   {
     "name": "Mission 1: Inferno [Assault]",
     "region": "Mission 1: Inferno",
@@ -225,11 +216,7 @@
     "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|",
     "place_item": ["Assault Victory"]
-  }
-]
-
-[
- "_comment": "Mission Clears [Vanguard]"
+  },
   {
     "name": "Mission 1: Inferno [Vanguard]",
     "region": "Mission 1: Inferno",
@@ -302,11 +289,7 @@
     "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|",
     "place_item": ["Vanguard Victory"]
-  }
-]
-
-[
- "_comment": "Mission Clears [Bulwark]"
+  },
   {
     "name": "Mission 1: Inferno [Bulwark]",
     "region": "Mission 1: Inferno",
@@ -379,11 +362,7 @@
     "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|",
     "place_item": ["Bulwark Victory"]
-  }
-]
-
-[
- "_comment": "Mission Clears [Sniper]"
+  },
   {
     "name": "Mission 1: Inferno [Sniper]",
     "region": "Mission 1: Inferno",
@@ -456,11 +435,7 @@
     "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|",
     "place_item": ["Sniper Victory"]
-  }
-]
-
-[
- "_comment": "Mission Clears [Heavy]"
+  },
   {
     "name": "Mission 1: Inferno [Heavy]",
     "region": "Mission 1: Inferno",
@@ -533,11 +508,7 @@
     "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|",
     "place_item": ["Heavy Victory"]
-  }
-]
-
-[
- "_comment": "Mission Clears [Techmarine]"
+  },
   {
     "name": "Mission 1: Inferno [Techmarine]",
     "region": "Mission 1: Inferno",
@@ -610,11 +581,7 @@
     "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|",
     "place_item": ["Techmarine Victory"]
-  }
-]
-
-[
- "_comment": "Mission 1 Difficulties"
+  },
   {
     "name": "Mission 1: Inferno [Minimal]",
     "region": "Mission 1: Inferno",
@@ -650,11 +617,7 @@
     "region": "Mission 1: Inferno",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 2 Difficulties"
+  },
   {
     "name": "Mission 2: Decapitation [Minimal]",
     "region": "Mission 2: Decapitation",
@@ -690,11 +653,7 @@
     "region": "Mission 2: Decapitation",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 3 Difficulties"
+  },
   {
     "name": "Mission 3: Vox Liberatis [Minimal]",
     "region": "Mission 3: Vox Liberatis",
@@ -730,11 +689,7 @@
     "region": "Mission 3: Vox Liberatis",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 4 Difficulties"
+  },
   {
     "name": "Mission 4: Reliquary [Minimal]",
     "region": "Mission 4: Reliquary",
@@ -770,11 +725,7 @@
     "region": "Mission 4: Reliquary",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 5 Difficulties"
+  },
   {
     "name": "Mission 5: Fall of Atreus [Minimal]",
     "region": "Mission 5: Fall of Atreus",
@@ -810,11 +761,7 @@
     "region": "Mission 5: Fall of Atreus",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 6 Difficulties"
+  },
   {
     "name": "Mission 6: Ballistic Engine [Minimal]",
     "region": "Mission 6: Ballistic Engine",
@@ -850,11 +797,7 @@
     "region": "Mission 6: Ballistic Engine",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 7 Difficulties"
+  },
   {
     "name": "Mission 7: Termination [Minimal]",
     "region": "Mission 7: Termination",
@@ -890,11 +833,7 @@
     "region": "Mission 7: Termination",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 8 Difficulties"
+  },
   {
     "name": "Mission 8: Obelisk [Minimal]",
     "region": "Mission 8: Obelisk",
@@ -930,11 +869,7 @@
     "region": "Mission 8: Obelisk",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 9 Difficulties"
+  },
   {
     "name": "Mission 9: Exfiltration [Minimal]",
     "region": "Mission 9: Exfiltration",
@@ -970,11 +905,7 @@
     "region": "Mission 9: Exfiltration",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 10 Difficulties"
+  },
   {
     "name": "Mission 10: Vortex [Minimal]",
     "region": "Mission 10: Vortex",
@@ -1010,11 +941,7 @@
     "region": "Mission 10: Vortex",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 11 Difficulties"
+  },
   {
     "name": "Mission 11: Reclamation [Minimal]",
     "region": "Mission 11: Reclamation",
@@ -1050,11 +977,7 @@
     "region": "Mission 11: Reclamation",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Mission 12 Difficulties"
+  },
   {
     "name": "Mission 12: Disruption [Minimal]",
     "region": "Mission 12: Disruption",
@@ -1090,11 +1013,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Mission Difficulty"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Gene Seeds"
+  },
   {
     "name": "Mission 1: Inferno Gene Seed",
     "region": "Mission 1: Inferno",
@@ -1166,11 +1085,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Gene Seeds"],
     "requires": ""
-  }
-]
-
-[
- "_comment": "Armory Datas"
+  },
   {
     "name": "Mission 1: Inferno Armory Data",
     "region": "Mission 1: Inferno",
@@ -1242,10 +1157,7 @@
     "region": "Mission 12: Disruption",
     "category": ["Armory Datas"],
     "requires": ""
-  }
-]
-
-[
+  },
   {
     "name": "Mission 1: Inferno [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 1: Inferno",
