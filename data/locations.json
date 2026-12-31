@@ -147,7 +147,7 @@
     "name": "Mission 12: Disruption [Tactical]",
     "region": "Mission 12: Disruption",
     "category": ["Tactical Missions"],
-    "requires": "|Tactical Class Unlock|",
+    "requires": "|Tactical Class Unlock|"
   },
   {
     "name": "Mission 13: Purgation [Tactical]",
@@ -226,7 +226,7 @@
     "name": "Mission 12: Disruption [Assault]",
     "region": "Mission 12: Disruption",
     "category": ["Assault Missions"],
-    "requires": "|Assault Class Unlock|",
+    "requires": "|Assault Class Unlock|"
   },
   {
     "name": "Mission 13: Purgation [Assault]",
@@ -305,7 +305,7 @@
     "name": "Mission 12: Disruption [Vanguard]",
     "region": "Mission 12: Disruption",
     "category": ["Vanguard Missions"],
-    "requires": "|Vanguard Class Unlock|",
+    "requires": "|Vanguard Class Unlock|"
   },
   {
     "name": "Mission 13: Purgation [Vanguard]",
@@ -384,7 +384,7 @@
     "name": "Mission 12: Disruption [Bulwark]",
     "region": "Mission 12: Disruption",
     "category": ["Bulwark Missions"],
-    "requires": "|Bulwark Class Unlock|",
+    "requires": "|Bulwark Class Unlock|"
   },
   {
     "name": "Mission 13: Purgation [Bulwark]",
@@ -463,7 +463,7 @@
     "name": "Mission 12: Disruption [Sniper]",
     "region": "Mission 12: Disruption",
     "category": ["Sniper Missions"],
-    "requires": "|Sniper Class Unlock|",
+    "requires": "|Sniper Class Unlock|"
   },
   {
     "name": "Mission 13: Purgation [Sniper]",
@@ -542,7 +542,7 @@
     "name": "Mission 12: Disruption [Heavy]",
     "region": "Mission 12: Disruption",
     "category": ["Heavy Missions"],
-    "requires": "|Heavy Class Unlock|",
+    "requires": "|Heavy Class Unlock|"
   },
   {
     "name": "Mission 13: Purgation [Heavy]",
@@ -621,7 +621,7 @@
     "name": "Mission 12: Disruption [Techmarine]",
     "region": "Mission 12: Disruption",
     "category": ["Techmarine Missions"],
-    "requires": "|Techmarine Class Unlock|",
+    "requires": "|Techmarine Class Unlock|"
   },
   {
     "name": "Mission 13: Purgation [Techmarine]",
