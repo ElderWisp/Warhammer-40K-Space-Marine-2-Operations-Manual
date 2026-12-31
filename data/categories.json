@@ -1299,5 +1299,110 @@
 	  "yaml_option": [
 	  "enable_weapon_sanity"
 	  ]
+  },
+  "Mission 13 Primaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Primaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Primaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Primaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Primaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Primaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Primaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Secondaries [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Secondaries [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Secondaries [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Secondaries [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Secondaries [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Secondaries [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Secondaries [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Melees [Tactical]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Melees [Assault]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Melees [Vanguard]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Melees [Bulwark]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Melees [Sniper]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Melees [Heavy]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
+  },
+  "Mission 13 Melees [Techmarine]": {
+	  "yaml_option": [
+	  "enable_weapon_sanity"
+	  ]
   }
 }

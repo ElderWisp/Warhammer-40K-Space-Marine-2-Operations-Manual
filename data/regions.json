@@ -45,6 +45,10 @@
     "connects_to": ["Mission 12: Disruption"]
   },
    "Mission 12: Disruption": {
-    "requires": "|Progressive Mission:11|"
+    "requires": "|Progressive Mission:11|",
+	"conects_to": ["Mission 13: Purgation"]
+  },
+   "Mission 13: Purgation": {
+    "requires": "|Progressive Mission:12|"
   }
 }

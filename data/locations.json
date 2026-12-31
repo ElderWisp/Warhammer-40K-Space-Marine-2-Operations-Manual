@@ -72,6 +72,12 @@
     "requires": ""
   },
   {
+    "name": "Mission 13: Purgation Clear",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission Completion"],
+    "requires": ""
+  },
+  {
     "name": "Mission 1: Inferno [Tactical]",
     "region": "Mission 1: Inferno",
     "category": ["Tactical Missions"],
@@ -140,6 +146,12 @@
   {
     "name": "Mission 12: Disruption [Tactical]",
     "region": "Mission 12: Disruption",
+    "category": ["Tactical Missions"],
+    "requires": "|Tactical Class Unlock|",
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical]",
+    "region": "Mission 13: Purgation",
     "category": ["Tactical Missions"],
     "requires": "|Tactical Class Unlock|",
     "place_item": ["Victory"]
@@ -215,6 +227,12 @@
     "region": "Mission 12: Disruption",
     "category": ["Assault Missions"],
     "requires": "|Assault Class Unlock|",
+  },
+  {
+    "name": "Mission 13: Purgation [Assault]",
+    "region": "Mission 13: Purgation",
+    "category": ["Assault Missions"],
+    "requires": "|Assault Class Unlock|",
     "place_item": ["Victory"]
   },
   {
@@ -286,6 +304,12 @@
   {
     "name": "Mission 12: Disruption [Vanguard]",
     "region": "Mission 12: Disruption",
+    "category": ["Vanguard Missions"],
+    "requires": "|Vanguard Class Unlock|",
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard]",
+    "region": "Mission 13: Purgation",
     "category": ["Vanguard Missions"],
     "requires": "|Vanguard Class Unlock|",
     "place_item": ["Victory"]
@@ -361,6 +385,12 @@
     "region": "Mission 12: Disruption",
     "category": ["Bulwark Missions"],
     "requires": "|Bulwark Class Unlock|",
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark]",
+    "region": "Mission 13: Purgation",
+    "category": ["Bulwark Missions"],
+    "requires": "|Bulwark Class Unlock|",
     "place_item": ["Victory"]
   },
   {
@@ -432,6 +462,12 @@
   {
     "name": "Mission 12: Disruption [Sniper]",
     "region": "Mission 12: Disruption",
+    "category": ["Sniper Missions"],
+    "requires": "|Sniper Class Unlock|",
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper]",
+    "region": "Mission 13: Purgation",
     "category": ["Sniper Missions"],
     "requires": "|Sniper Class Unlock|",
     "place_item": ["Victory"]
@@ -507,6 +543,12 @@
     "region": "Mission 12: Disruption",
     "category": ["Heavy Missions"],
     "requires": "|Heavy Class Unlock|",
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy]",
+    "region": "Mission 13: Purgation",
+    "category": ["Heavy Missions"],
+    "requires": "|Heavy Class Unlock|",
     "place_item": ["Victory"]
   },
   {
@@ -578,6 +620,12 @@
   {
     "name": "Mission 12: Disruption [Techmarine]",
     "region": "Mission 12: Disruption",
+    "category": ["Techmarine Missions"],
+    "requires": "|Techmarine Class Unlock|",
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine]",
+    "region": "Mission 13: Purgation",
     "category": ["Techmarine Missions"],
     "requires": "|Techmarine Class Unlock|",
     "place_item": ["Victory"]
@@ -1015,6 +1063,42 @@
     "requires": ""
   },
   {
+    "name": "Mission 13: Purgation [Minimal]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 13: Purgation [Average]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 13: Purgation [Substantial]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 13: Purgation [Ruthless]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 13: Purgation [Lethal]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 13: Purgation [Absolute]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission Difficulty"],
+    "requires": ""
+  },
+  {
     "name": "Mission 1: Inferno Gene Seed",
     "region": "Mission 1: Inferno",
     "category": ["Gene Seeds"],
@@ -1087,6 +1171,12 @@
     "requires": ""
   },
   {
+    "name": "Mission 13: Purgation Gene Seed",
+    "region": "Mission 13: Purgation",
+    "category": ["Gene Seeds"],
+    "requires": ""
+  },
+  {
     "name": "Mission 1: Inferno Armory Data",
     "region": "Mission 1: Inferno",
     "category": ["Armory Datas"],
@@ -1155,6 +1245,12 @@
   {
     "name": "Mission 12: Disruption Armory Data",
     "region": "Mission 12: Disruption",
+    "category": ["Armory Datas"],
+    "requires": ""
+  },
+  {
+    "name": "Mission 13: Purgation Armory Data",
+    "region": "Mission 13: Purgation",
     "category": ["Armory Datas"],
     "requires": ""
   },
@@ -6109,42 +6205,6 @@
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
-    "name": "Mission 12: Disruption [Assault] [Armory Data]",
-    "region": "Mission 12: Disruption",
-    "category": ["Assault Armory Data"],
-    "requires": "|Assault Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Vanguard] [Armory Data]",
-    "region": "Mission 12: Disruption",
-    "category": ["Vanguard Armory Data"],
-    "requires": "|Vanguard Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Bulwark] [Armory Data]",
-    "region": "Mission 12: Disruption",
-    "category": ["Bulwark Armory Data"],
-    "requires": "|Bulwark Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Sniper] [Armory Data]",
-    "region": "Mission 12: Disruption",
-    "category": ["Sniper Armory Data"],
-    "requires": "|Sniper Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Heavy] [Armory Data]",
-    "region": "Mission 12: Disruption",
-    "category": ["Heavy Armory Data"],
-    "requires": "|Heavy Class Unlock|"
-  },
-  {
-    "name": "Mission 12: Disruption [Techmarine] [Armory Data]",
-    "region": "Mission 12: Disruption",
-    "category": ["Techmarine Armory Data"],
-    "requires": "|Techmarine Class Unlock|"
-  },
-  {
     "name": "Mission 12: Disruption [Tactical] [Auto Bolt Rifle]",
     "region": "Mission 12: Disruption",
     "category": ["Mission 12 Primaries [Tactical]"],
@@ -6592,6 +6652,456 @@
     "name": "Mission 12: Disruption [Techmarine] [Omnissian Axe]",
     "region": "Mission 12: Disruption",
     "category": ["Mission 12 Melees [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Auto Bolt Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Tactical]"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Tactical]"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Combat Knife]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Tactical]"],
+    "requires": "|Tactical Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Bolt Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Heavy Bolt Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Stalker Bolt Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Bolt Carbine]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:4|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Plasma Incinerator]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:5|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Melta Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:6|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Pyreblaster]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Primary [Tactical]:7|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Heavy Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Plasma Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Secondary [Tactical]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Tactical] [Chainsword]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Tactical]"],
+    "requires": "|Tactical Class Unlock| and |Progressive Melee [Tactical]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Assault]"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Chainsword]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Assault]"],
+    "requires": "|Assault Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Heavy Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Assault]"],
+    "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Plasma Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Assault]"],
+    "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Inferno Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Assault]"],
+    "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Neo-Volkite Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Assault]"],
+    "requires": "|Assault Class Unlock| and |Progressive Secondary [Assault]:4|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Thunder Hammer]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Assault]"],
+    "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Power Fist]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Assault]"],
+    "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Power Sword]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Assault]"],
+    "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Assault] [Power Axe]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Assault]"],
+    "requires": "|Assault Class Unlock| and |Progressive Melee [Assault]:4|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Instigator Bolt Carbine]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Vanguard]"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Vanguard]"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Combat Knife]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Vanguard]"],
+    "requires": "|Vanguard Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Bolt Carbine]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Vanguard]"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Occulus Bolt Carbine]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Vanguard]"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Melta Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Vanguard]"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Primary [Vanguard]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Heavy Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Vanguard]"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Inferno Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Vanguard]"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Neo-Volkite Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Vanguard]"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Secondary [Vanguard]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Chainsword]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Vanguard]"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Vanguard] [Power Axe]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Vanguard]"],
+    "requires": "|Vanguard Class Unlock| and |Progressive Melee [Vanguard]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Bulwark]"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Chainsword]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Bulwark]"],
+    "requires": "|Bulwark Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Heavy Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Bulwark]"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Plasma Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Bulwark]"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Neo-Volkite Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Bulwark]"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Secondary [Bulwark]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Thunder Hammer]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Bulwark]"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Power Fist]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Bulwark]"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Power Sword]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Bulwark]"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Bulwark] [Power Axe]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Bulwark]"],
+    "requires": "|Bulwark Class Unlock| and |Progressive Melee [Bulwark]:4|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Stalker Bolt Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Sniper]"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Sniper]"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Combat Knife]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Sniper]"],
+    "requires": "|Sniper Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Instigator Bolt Carbine]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Sniper]"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Bolt Sniper Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Sniper]"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Bolt Carbine]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Sniper]"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Las Fusil]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Sniper]"],
+    "requires": "|Sniper Class Unlock| and |Progressive Primary [Sniper]:4|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Heavy Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Sniper]"],
+    "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Sniper] [Inferno Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Sniper]"],
+    "requires": "|Sniper Class Unlock| and |Progressive Secondary [Sniper]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Heavy Bolt Rilfe]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Heavy]"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Heavy]"],
+    "requires": "|Heavy Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Heavy Bolter]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Heavy]"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Heavy Plasma Incinetator]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Heavy]"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Multi-Melta]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Heavy]"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Pyrecannon]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Heavy]"],
+    "requires": "|Heavy Class Unlock| and |Progressive Primary [Heavy]:4|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Heavy Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Heavy]"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Plasma Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Heavy]"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Heavy] [Inferno Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Heavy]"],
+    "requires": "|Heavy Class Unlock| and |Progressive Secondary [Heavy]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Auto Bolt Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Combat Knife]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Techmarine]"],
+    "requires": "|Techmarine Class Unlock|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Bolt Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Heavy Bolt Rifle]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Occulus Bolt Carbine]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Plasma Incinerator]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Primaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Primary [Techmarine]:4|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Heavy Bolt Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Plasma Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Inferno Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:3|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Neo-Volkite Pistol]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Secondaries [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Secondary [Techmarine]:4|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Power Sword]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:1|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Power Axe]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Techmarine]"],
+    "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:2|"
+  },
+  {
+    "name": "Mission 13: Purgation [Techmarine] [Omnissian Axe]",
+    "region": "Mission 13: Purgation",
+    "category": ["Mission 13 Melees [Techmarine]"],
     "requires": "|Techmarine Class Unlock| and |Progressive Melee [Techmarine]:3|"
   },
   {
